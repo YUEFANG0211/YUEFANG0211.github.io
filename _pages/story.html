@@ -1,0 +1,600 @@
+---
+layout: null
+permalink: /
+title: "Yue Fang"
+sitemap: true
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yue Fang — Data for machines that move</title>
+  <meta name="description" content="Yue Fang works on data for machines that move. Previously autonomous-driving data algorithms at NIO. Now robot data at ByteDance.">
+  <link rel="canonical" href="https://yuefang0211.github.io/">
+  <link rel="icon" href="/images/favicon.svg">
+  <meta property="og:title" content="Yue Fang — Data for machines that move">
+  <meta property="og:description" content="From the rare frame in a fleet of cars to the whole action of a robot.">
+  <meta property="og:image" content="https://yuefang0211.github.io/images/profile.png">
+  <meta property="og:url" content="https://yuefang0211.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,520&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("yf-lang");
+        var lang = saved || ((navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
+        document.documentElement.lang = lang === "zh" ? "zh" : "en";
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --paper: #f4efe6;
+      --paper-2: #ebe4d8;
+      --ink: #1c1714;
+      --ink-soft: #3c342c;
+      --muted: #5e564c;
+      --line: #ddd3c4;
+      --clay: #9d3b2c;
+      --clay-deep: #74291d;
+      --white: #fffcf7;
+      --shadow: 0 18px 50px rgba(48, 32, 18, 0.08);
+      --serif: "Fraunces", "Iowan Old Style", Palatino, "Songti SC", serif;
+      --sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+      --serif-zh: "Noto Serif SC", "Songti SC", "STSong", "PMingLiU", serif;
+      --sans-zh: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .bar { display: none; }
+    }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 480px at 0% -10%, #fffaf3 0%, transparent 55%),
+        radial-gradient(800px 420px at 100% 0%, #f6e4d4 0%, transparent 50%),
+        var(--paper);
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+    html[lang="zh"] body { font-family: var(--sans-zh); }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    .bar {
+      position: fixed; inset: 0 0 auto 0; height: 3px; transform-origin: 0 50%;
+      transform: scaleX(0); background: var(--clay); z-index: 30;
+    }
+    .nav {
+      position: sticky; top: 0; z-index: 20;
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid transparent;
+    }
+    .nav-inner {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 0.75rem 1rem;
+      padding: 0.85rem 0;
+    }
+    .nav.is-stuck { border-bottom-color: var(--line); }
+    .brand {
+      font-family: var(--serif);
+      font-weight: 620;
+      letter-spacing: -0.03em;
+      text-decoration: none;
+      font-size: 1.15rem;
+      margin-right: auto;
+    }
+    html[lang="zh"] .brand { font-family: var(--serif-zh); }
+    .nav-links { display: flex; gap: 1.15rem; align-items: center; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    html[lang="zh"] .nav-links a {
+      letter-spacing: 0.08em;
+      text-transform: none;
+      font-size: 0.95rem;
+    }
+    .nav-links a.is-active { color: var(--ink); }
+    #lang {
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 0.35rem 0.75rem;
+      cursor: pointer;
+      font: inherit;
+      font-size: 0.82rem;
+    }
+    #lang:hover { border-color: var(--ink); }
+    .hero { padding: 9vh 0 2.5rem; }
+    .kicker {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+    html[lang="zh"] .kicker { letter-spacing: 0.18em; text-transform: none; }
+    h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 560;
+      font-size: clamp(2.7rem, 6.2vw, 5.35rem);
+      line-height: 1.02;
+      letter-spacing: -0.035em;
+      max-width: 16em;
+    }
+    html[lang="zh"] h1,
+    html[lang="zh"] .mark-title,
+    html[lang="zh"] .pull,
+    html[lang="zh"] .card strong {
+      font-family: var(--serif-zh);
+      letter-spacing: 0;
+    }
+    h1 em { font-style: italic; font-weight: 520; color: var(--clay); }
+    .dek {
+      max-width: 38rem;
+      margin: 1.6rem 0 0;
+      font-size: 1.18rem;
+      line-height: 1.6;
+      color: var(--ink-soft);
+    }
+    .roles {
+      display: flex; flex-wrap: wrap; gap: 1.25rem 2.5rem;
+      margin-top: 2.4rem; padding-top: 1.3rem;
+      border-top: 1px solid var(--line);
+    }
+    .roles p { margin: 0; }
+    .roles span {
+      display: block; color: var(--muted);
+      font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    html[lang="zh"] .roles span { letter-spacing: 0.12em; text-transform: none; font-size: 0.85rem; }
+    .roles strong { display: block; margin-top: 0.25rem; font-weight: 580; font-size: 1.05rem; letter-spacing: 0; text-transform: none; }
+    .spine {
+      margin: 3.5rem 0 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .beats {
+      list-style: none; margin: 1rem 0 0; padding: 0;
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1px; background: var(--line); border: 1px solid var(--line);
+    }
+    .beats a {
+      display: flex; flex-direction: column; gap: 0.35rem;
+      min-height: 9.5rem; padding: 1.2rem 1.25rem 1.35rem;
+      background: color-mix(in srgb, var(--paper) 70%, var(--white));
+      text-decoration: none;
+    }
+    .beats a:hover { background: var(--white); }
+    .beats .n {
+      font-family: var(--serif); color: var(--clay);
+      font-size: 1.55rem; letter-spacing: -0.03em; line-height: 1;
+    }
+    .beats strong { font-weight: 600; font-size: 1.15rem; }
+    .beats em { font-style: normal; color: var(--muted); font-size: 0.92rem; }
+    .chapter {
+      display: grid;
+      grid-template-columns: minmax(160px, 230px) minmax(0, 1fr);
+      gap: 2rem 3.5rem;
+      padding: 6.5rem 0;
+      border-top: 1px solid var(--line);
+    }
+    .chapter-mark { position: sticky; top: 6.5rem; align-self: start; }
+    .num {
+      display: block;
+      font-family: var(--serif);
+      font-size: 3.4rem;
+      line-height: 0.9;
+      color: var(--clay);
+      letter-spacing: -0.04em;
+    }
+    h2.mark-title {
+      display: block; margin: 0.8rem 0 0;
+      font-family: var(--serif); font-size: 1.85rem;
+      font-weight: 560; letter-spacing: -0.03em; line-height: 1.1;
+    }
+    .mark-line { display: block; margin-top: 0.7rem; color: var(--muted); max-width: 14em; }
+    .chapter-body { max-width: 66ch; }
+    .chapter-body p { margin: 0 0 1.05rem; }
+    figure { margin: 1.6rem 0 0.4rem; }
+    figure img {
+      width: 100%; height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      background: var(--white);
+    }
+    figcaption { margin-top: 0.7rem; color: var(--muted); font-size: 0.92rem; }
+    .card {
+      display: block; margin-top: 1rem; padding: 1rem 1.1rem 1.05rem;
+      border: 1px solid var(--line); border-radius: 14px;
+      text-decoration: none; background: color-mix(in srgb, var(--white) 65%, transparent);
+    }
+    .card:hover { border-color: #c9b5a2; background: var(--white); }
+    .card-kicker {
+      display: block; color: var(--clay-deep);
+      font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    html[lang="zh"] .card-kicker { letter-spacing: 0.08em; text-transform: none; font-size: 0.85rem; }
+    .card strong { display: block; margin: 0.35rem 0 0.2rem; font-family: var(--serif); font-weight: 560; font-size: 1.2rem; letter-spacing: -0.02em; line-height: 1.3; }
+    .card-meta { color: var(--muted); font-size: 0.92rem; }
+    .episode {
+      list-style: none; display: flex; flex-wrap: wrap; gap: 0.55rem;
+      margin: 1.4rem 0 0.2rem; padding: 0;
+    }
+    .episode li {
+      padding: 0.45rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--white);
+      font-size: 0.95rem;
+    }
+    .episode li.miss { color: var(--clay-deep); border-color: #e4c2b8; background: #fbf3ef; }
+    .pull {
+      margin: 0; padding: 1rem 0 5rem;
+      max-width: 14em;
+      font-family: var(--serif);
+      font-weight: 520;
+      font-size: clamp(2rem, 4.4vw, 3.5rem);
+      line-height: 1.18;
+      letter-spacing: -0.03em;
+    }
+    .record {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 2rem 2.5rem;
+      padding: 3.5rem 0 4rem;
+      border-top: 1px solid var(--line);
+    }
+    .portrait {
+      margin: 0; width: 150px;
+    }
+    .portrait img {
+      width: 150px; height: 190px; object-fit: cover; object-position: center 15%;
+      border-radius: 12px; box-shadow: none;
+    }
+    .portrait figcaption { font-size: 0.85rem; }
+    .facts { display: grid; grid-template-columns: 1.15fr 1fr 0.9fr; gap: 1.5rem 2rem; }
+    .facts h2 {
+      margin: 0 0 0.9rem;
+      font-family: var(--sans);
+      font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
+    }
+    html[lang="zh"] .facts h2 { font-family: var(--sans-zh); letter-spacing: 0.14em; text-transform: none; font-size: 0.9rem; }
+    .facts ul { list-style: none; margin: 0; padding: 0; }
+    .facts li { margin: 0 0 0.95rem; }
+    .facts .sub, .facts a.quiet { color: var(--muted); display: block; font-size: 0.92rem; }
+    .facts a { text-underline-offset: 3px; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.3rem 0 2rem;
+      display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+      color: var(--muted); font-size: 0.92rem;
+    }
+    footer a { color: var(--ink-soft); }
+    html[lang="en"] .zh { display: none !important; }
+    html[lang="zh"] .en { display: none !important; }
+    @media (max-width: 860px) {
+      .nav-links a[href="#record"] { display: none; }
+      .chapter, .record, .facts, .beats { grid-template-columns: 1fr; }
+      .chapter { padding: 3.5rem 0; gap: 1rem; }
+      .chapter-mark { position: static; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.7rem; }
+      .num { font-size: 2.2rem; }
+      h2.mark-title { margin: 0; font-size: 1.6rem; }
+      .mark-line { flex-basis: 100%; margin-top: 0.35rem; }
+      .hero { padding-top: 6vh; }
+      .record { padding-top: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar" id="bar"></div>
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <span class="en">Yue Fang</span>
+      <span class="zh">方悦</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#road" data-spy><span class="en">Road</span><span class="zh">路</span></a>
+      <a href="#doubt" data-spy><span class="en">Doubt</span><span class="zh">怀疑</span></a>
+      <a href="#hand" data-spy><span class="en">Hand</span><span class="zh">手</span></a>
+      <a href="#record" data-spy><span class="en">Record</span><span class="zh">记录</span></a>
+    </nav>
+    <button type="button" id="lang" aria-label="Switch language">
+      <span class="en">中文</span>
+      <span class="zh">EN</span>
+    </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="kicker">
+        <span class="en">Yue Fang · 方悦</span>
+        <span class="zh">方悦 · Yue Fang</span>
+      </p>
+      <h1>
+        <span class="en">Before a machine moves,<br>someone decides what<br>it is allowed to <em>remember</em>.</span>
+        <span class="zh">机器要动起来，<br>得先有人决定<br>它能<em>记住</em>什么。</span>
+      </h1>
+      <p class="dek">
+        <span class="en">I work on that decision. At NIO it was the rare frame in a fleet of cars. At ByteDance it is the whole action of a robot.</span>
+        <span class="zh">我做的就是这个决定。在蔚来，是从车队里把稀有的那一帧找出来。在字节，是把机器人的一整段动作留下来。</span>
+      </p>
+      <div class="roles">
+        <p>
+          <span class="en">Now</span><span class="zh">现在</span>
+          <strong><span class="en">ByteDance · robot data</span><span class="zh">字节跳动 · 机器人数据</span></strong>
+        </p>
+        <p>
+          <span class="en">Before</span><span class="zh">此前</span>
+          <strong><span class="en">NIO · autonomous-driving data algorithms</span><span class="zh">蔚来 · 自动驾驶数据算法</span></strong>
+        </p>
+      </div>
+      <p class="spine">
+        <span class="en">One question, three subjects: a car, a model that talks, a robot hand.</span>
+        <span class="zh">同一个问题，换了三次对象：车，会说话的模型，机器人的手。</span>
+      </p>
+      <ol class="beats">
+        <li>
+          <a href="#road">
+            <span class="n">01</span>
+            <strong><span class="en">The road</span><span class="zh">路</span></strong>
+            <em><span class="en">Keep the rare frame</span><span class="zh">把稀有的那一帧留下</span></em>
+          </a>
+        </li>
+        <li>
+          <a href="#doubt">
+            <span class="n">02</span>
+            <strong><span class="en">The doubt</span><span class="zh">怀疑</span></strong>
+            <em><span class="en">Catch the fluent mistake</span><span class="zh">抓住说得很顺的错话</span></em>
+          </a>
+        </li>
+        <li>
+          <a href="#hand">
+            <span class="n">03</span>
+            <strong><span class="en">The hand</span><span class="zh">手</span></strong>
+            <em><span class="en">Keep the whole action</span><span class="zh">把整段动作留下</span></em>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <article class="chapter wrap" id="road">
+      <header class="chapter-mark">
+        <span class="num">01</span>
+        <h2 class="mark-title"><span class="en">The road</span><span class="zh">路</span></h2>
+        <span class="mark-line"><span class="en">Keep the rare frame.</span><span class="zh">把稀有的那一帧留下。</span></span>
+      </header>
+      <div class="chapter-body">
+        <p>
+          <span class="en">A car already carries cameras. The work is deciding which moment in the fleet gets to change the model.</span>
+          <span class="zh">车自己带着相机。要做的是决定车队里的哪一个瞬间，有资格去改模型。</span>
+        </p>
+        <p>
+          <span class="en">From February to June 2025 I was in NIO’s Data Algorithms department, in the vehicle-end mining group. The algorithms searched driving the cars had already done: a cut-in, a strange obstacle, a kind of object the previous model had barely seen. The frame that teaches something is usually the uncommon one.</span>
+          <span class="zh">2025 年 2 月到 6 月，我在蔚来数据算法部的车端挖掘组。算法在车已经跑过的数据里找：别车切入、陌生的障碍、上一版模型几乎没见过的那一类物体。真正能教会模型一点新东西的，常常是不常见的那一帧。</span>
+        </p>
+        <p>
+          <span class="en">Two shorter stops were the way up. Through the second half of 2024 I sat with Wang Hong’s group at Tsinghua’s School of Vehicle and Mobility, next to people building the vehicle itself. In January 2025 I was at CEC, in a large-model data group, watching a training set get assembled before any model runs. By the time I reached the mining group, driving data already felt like an argument the fleet was making.</span>
+          <span class="zh">走到蔚来之前，有两段短上坡。2024 年下半年，我在清华大学车辆与运载学院王红老师的组里，旁边是在做车的人。2025 年 1 月，我在 CEC 的大模型数据组，看一份训练集怎样在模型开跑之前被凑出来。等到做车端挖掘，驾驶数据在我看来已经是车队提出的一个论证。</span>
+        </p>
+        <figure>
+          <img src="/images/meta.png" alt="A street scene read by a stereo perception system, with boxes on cars, riders, and pedestrians.">
+          <figcaption>
+            <span class="en">The same street, read twice. Perception, from the driving side of this story.</span>
+            <span class="zh">同一条街，读两遍。这是驾驶这一侧的感知。</span>
+          </figcaption>
+        </figure>
+        <a class="card" href="https://pss-system.cponline.cnipa.gov.cn/retrieveList?prevPageTit=changgui" target="_blank" rel="noopener noreferrer">
+          <span class="card-kicker"><span class="en">Invention patent · 2025</span><span class="zh">发明专利 · 2025</span></span>
+          <strong>
+            <span class="en">Target detection with an incremental-learning perception model</span>
+            <span class="zh">基于增量学习感知模型的目标检测方法及装置</span>
+          </strong>
+          <span class="card-meta">CN202411715425</span>
+        </a>
+      </div>
+    </article>
+
+    <article class="chapter wrap" id="doubt">
+      <header class="chapter-mark">
+        <span class="num">02</span>
+        <h2 class="mark-title"><span class="en">The doubt</span><span class="zh">怀疑</span></h2>
+        <span class="mark-line"><span class="en">Catch the fluent mistake.</span><span class="zh">抓住说得很顺的错话。</span></span>
+      </header>
+      <div class="chapter-body">
+        <p>
+          <span class="en">A model can call a lighthouse a farm, in a perfectly calm sentence. The figure on this page is from Sarah. The caption is fluent, and it is wrong.</span>
+          <span class="zh">模型可以用一句很平静的话，把灯塔说成农场。这页上的图来自 Sarah：描述很通顺，而且是错的。</span>
+        </p>
+        <p>
+          <span class="en">Since September 2025 I have been a graduate student at Southeast University, School of Cyber Science and Engineering, advised by Zhang Jing. Sarah detects hallucination in large vision-language models from a single generation. A locator finds where the semantic claim sits. A purifier holds that claim apart from tokens that only sound related. Uncertainty is read from the distribution the model already produced.</span>
+          <span class="zh">2025 年 9 月起，我在东南大学网络空间安全学院读研究生，导师是张晶。Sarah 用一次生成来检测大型视觉语言模型里的幻觉。定位器找出语义主张落在哪里，净化器把它和那些只是听起来相关的词分开。不确定度从模型已经给出的分布里读出来。</span>
+        </p>
+        <p>
+          <span class="en">A mined driving frame and a robot episode fail in the same way when the model is sure about something it did not see. I want that doubt kept inside the system, especially when several agents share one plan and one of them is certain. The write-up is in review at IMAVIS 2026. The code is public.</span>
+          <span class="zh">挖出来的驾驶帧，和机器人的一段数据，会以同一种方式失败：模型对自己没看见的东西过于确信。我希望这种怀疑留在系统里面。几个智能体共用一个计划、而其中一个过分确定的时候，尤其需要它。文章在投 IMAVIS 2026，代码是公开的。</span>
+        </p>
+        <figure>
+          <img src="/images/sarah.png" alt="Sarah diagram: a seagull by a lighthouse is captioned as a farm, then semantic claims are located, purified, and checked for hallucination.">
+          <figcaption>
+            <span class="en">Sarah. Locate the claim, purify it, then decide whether the sentence saw the picture.</span>
+            <span class="zh">Sarah。先定位主张，再把它净化，然后判断这句话有没有看见图。</span>
+          </figcaption>
+        </figure>
+        <a class="card" href="https://github.com/YUEFANG0211/Sarah">
+          <span class="card-kicker"><span class="en">Paper · code</span><span class="zh">论文 · 代码</span></span>
+          <strong>Sarah</strong>
+          <span class="card-meta">
+            <span class="en">Hallucination detection for large vision-language models · IMAVIS 2026</span>
+            <span class="zh">大型视觉语言模型的幻觉检测 · IMAVIS 2026</span>
+          </span>
+        </a>
+      </div>
+    </article>
+
+    <article class="chapter wrap" id="hand">
+      <header class="chapter-mark">
+        <span class="num">03</span>
+        <h2 class="mark-title"><span class="en">The hand</span><span class="zh">手</span></h2>
+        <span class="mark-line"><span class="en">Keep the whole action.</span><span class="zh">把整段动作留下。</span></span>
+      </header>
+      <div class="chapter-body">
+        <p>
+          <span class="en">I now work on robot data at ByteDance.</span>
+          <span class="zh">我现在在字节跳动做机器人数据。</span>
+        </p>
+        <p>
+          <span class="en">A drive is a path through traffic. A robot episode is a task that has to end: look, reach, close, place, and try again when the first attempt misses. The record has to hold the intention together with the pixels. The camera looks at a table, a bin, a handle, another robot.</span>
+          <span class="zh">一次驾驶，是穿过车流的一条路。机器人的一段数据，是一件必须做完的事：看、伸手、合拢、放下，第一次没做成就再试。记录里要同时留下意图和像素。相机看着的是桌面、箱子、把手，或者另一台机器人。</span>
+        </p>
+        <ol class="episode" aria-label="An episode">
+          <li><span class="en">Look</span><span class="zh">看</span></li>
+          <li><span class="en">Reach</span><span class="zh">伸手</span></li>
+          <li><span class="en">Close</span><span class="zh">合拢</span></li>
+          <li><span class="en">Place</span><span class="zh">放下</span></li>
+          <li class="miss"><span class="en">Recover</span><span class="zh">再试</span></li>
+        </ol>
+        <p>
+          <span class="en">At NIO the unit was a scene the fleet should keep. Here the unit is an episode a policy should be allowed to learn from: complete enough to carry the goal, honest enough to include the miss.</span>
+          <span class="zh">在蔚来，单位是车队应该留下的一个场景。在这里，单位是策略可以被拿去学的一段数据：完整到装得下目标，诚实到包含失手。</span>
+        </p>
+        <p>
+          <span class="en">The machine changed. The question stayed.</span>
+          <span class="zh">机器换了。问题还在。</span>
+        </p>
+      </div>
+    </article>
+
+    <section class="wrap" id="close">
+      <p class="pull">
+        <span class="en">Before it moves, what does the data remember?</span>
+        <span class="zh">在它动之前，数据记住了什么？</span>
+      </p>
+    </section>
+
+    <section class="record wrap" id="record">
+      <figure class="portrait">
+        <img src="/images/profile.png" alt="Yue Fang">
+        <figcaption>
+          <span class="en">Yue Fang</span>
+          <span class="zh">方悦</span>
+        </figcaption>
+      </figure>
+      <div class="facts">
+        <div>
+          <h2><span class="en">Path</span><span class="zh">经历</span></h2>
+          <ul>
+            <li>
+              <span class="en">ByteDance · robot data</span><span class="zh">字节跳动 · 机器人数据</span>
+              <span class="sub"><span class="en">Now</span><span class="zh">现在</span></span>
+            </li>
+            <li>
+              <span class="en">NIO · Data Algorithms, vehicle-end mining</span><span class="zh">蔚来 · 数据算法部，车端挖掘组</span>
+              <span class="sub">2025.02 – 2025.06</span>
+            </li>
+            <li>
+              <span class="en">CEC · large-model data</span><span class="zh">CEC · 大模型数据</span>
+              <span class="sub">2025.01 – 2025.02</span>
+            </li>
+            <li>
+              <span class="en">Tsinghua · Vehicle and Mobility, Wang Hong’s group</span><span class="zh">清华大学车辆与运载学院 · 王红老师组</span>
+              <span class="sub">2024.05 – 2024.11</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2><span class="en">School</span><span class="zh">学校</span></h2>
+          <ul>
+            <li>
+              <span class="en">Southeast University</span><span class="zh">东南大学</span>
+              <span class="sub"><span class="en">Cyber Science and Engineering · graduate</span><span class="zh">网络空间安全学院 · 研究生</span></span>
+              <span class="sub"><span class="en">Advisor Zhang Jing · 2025.09 –</span><span class="zh">导师张晶 · 2025.09 –</span></span>
+            </li>
+            <li>
+              <span class="en">Beijing Jiaotong University</span><span class="zh">北京交通大学</span>
+              <span class="sub"><span class="en">Information Engineering · B.Eng.</span><span class="zh">信息工程 · 本科</span></span>
+              <span class="sub">2021.09 – 2025.06</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2><span class="en">Links</span><span class="zh">链接</span></h2>
+          <ul>
+            <li><a href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a></li>
+            <li><a href="https://github.com/YUEFANG0211">GitHub</a></li>
+            <li><a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Google Scholar</a></li>
+            <li><a href="https://orcid.org/0009-0007-4469-789X">ORCID</a></li>
+            <li><a href="/assets/YueFang_CV.pdf">CV</a></li>
+            <li><a class="quiet" href="/publications/"><span class="en">All publications</span><span class="zh">论文页</span></a><span class="sub">1206137707@qq.com</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 <span class="en">Yue Fang</span><span class="zh">方悦</span></span>
+    <a href="/about/"><span class="en">Plain record</span><span class="zh">纯文字记录</span></a>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var button = document.getElementById("lang");
+      function apply(lang) {
+        root.lang = lang;
+        document.title = lang === "zh"
+          ? "方悦 — 让机器记住什么"
+          : "Yue Fang — Data for machines that move";
+        try { localStorage.setItem("yf-lang", lang); } catch (e) {}
+      }
+      apply(root.lang === "zh" ? "zh" : "en");
+      button.addEventListener("click", function () {
+        apply(root.lang === "zh" ? "en" : "zh");
+      });
+
+      var bar = document.getElementById("bar");
+      var nav = document.getElementById("nav");
+      function onScroll() {
+        var h = root.scrollHeight - root.clientHeight;
+        bar.style.transform = "scaleX(" + (h > 0 ? root.scrollTop / h : 0) + ")";
+        nav.classList.toggle("is-stuck", root.scrollTop > 8);
+      }
+      document.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      var links = Array.prototype.slice.call(document.querySelectorAll("[data-spy]"));
+      var sections = links.map(function (a) { return document.querySelector(a.getAttribute("href")); });
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            links.forEach(function (link) {
+              link.classList.toggle("is-active", link.getAttribute("href") === "#" + entry.target.id);
+            });
+          });
+        }, { rootMargin: "-45% 0px -45% 0px", threshold: 0 });
+        sections.forEach(function (section) { if (section) io.observe(section); });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,21 +1,20 @@
 ---
-permalink: /
-title: "About Me"
+permalink: /about/
+title: "Record"
 author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
 ---
-I am Yue Fang (方悦), a first-year graduate student at the School of Cyber Science and Engineering, Southeast University advised by Zhang Jing.I have long been dedicated to research on **multimodal large language models (MLLMs)** and have engaged in multiple MLLM-related **autonomous driving** projects. Currently, I am interested in **the detection and mitigation of hallucinations in LLM-based Multi-Agents System**. 
+This page is the plain record. The story is on the [homepage](/).
+
+I am Yue Fang (方悦), a graduate student at the School of Cyber Science and Engineering, Southeast University, advised by Zhang Jing. I work on data for machines that move: robot data at ByteDance now, and autonomous-driving data algorithms at NIO before that. My research looks at hallucination in vision-language models, and at how that failure spreads in multi-agent systems.
 <br>
-You can find my CV here: [Fang Yue](../assets/YueFang_CV.pdf)
+CV: [Yue Fang](../assets/YueFang_CV.pdf)
 <br>
-Feel free to contact (yuefang979@gmail.com, 1206137707@qq.com)!
+Email: yuefang979@gmail.com · 1206137707@qq.com
 
 Education
 ------
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
-  <img src="images/seu0.png" alt="Southeast University Logo" style="width: 80px; height: auto;"/>
+  <img src="/images/seu0.png" alt="Southeast University Logo" style="width: 80px; height: auto;"/>
   <div>
     <strong>Southeast University</strong><br>
     School of Cyber Science and Engineering<br>
@@ -24,33 +23,38 @@ Education
 </div>
 
 <div style="display: flex; align-items: center; gap: 20px;">
-  <img src="images/bjtu.png" alt="Beijing Jiaotong University Logo" style="width: 90px; height: auto;"/>
+  <img src="/images/bjtu.png" alt="Beijing Jiaotong University Logo" style="width: 90px; height: auto;"/>
   <div>
     <strong>Beijing Jiaotong University</strong><br>
     School of Electronic and Information Engineering<br>
-    2021.09 ~ 2025.06: Information Engineering, Master's Student
+    2021.09 ~ 2025.06: Information Engineering, B.Eng.
   </div>
 </div>
 
 Experience
 ------
-I have been fortunately interning and collaborating with:
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
-  <img src="images/nio.png" alt="NIO Logo" style="width: 80px; height: auto;"/>
+  <div>
+    <strong>ByteDance</strong><br>
+    Robot data, current
+  </div>
+</div>
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
+  <img src="/images/nio.png" alt="NIO Logo" style="width: 80px; height: auto;"/>
   <div>
     <strong>NIO</strong><br>
     Data Algorithms Department - Vehicle-end Mining Group, 2025.02 ~ 2025.06 
   </div>
 </div>
 <div style="display: flex; align-items: center; gap: 20px;">
-  <img src="images/cec.png" alt="CEC Logo" style="width: 80px; height: auto;"/>
+  <img src="/images/cec.png" alt="CEC Logo" style="width: 80px; height: auto;"/>
   <div>
     <strong>CEC</strong><br>
     Intelligent Applications Research and Development Center - Large Model Data Development Group, 2025.01 ~ 2025.02
   </div>
 </div>
 <div style="display: flex; align-items: center; gap: 20px;">
-  <img src="images/thu.png" alt="thu Logo" style="width: 80px; height: auto;"/>
+  <img src="/images/thu.png" alt="thu Logo" style="width: 80px; height: auto;"/>
   <div>
     <strong>Tsinghua University</strong><br>
     School of Vehicle and Mobility- Research Group of Associate Researcher Wang Hong, 2024.05 ~ 2024.11
@@ -67,7 +71,7 @@ Publication
 ------
 (*indicates equal contribution)
 <div style="display: flex; align-items: center; gap: 20px;">
-  <img src="images/sarah.png" alt="sarah Logo" style="width: 200px; height: auto;"/>
+  <img src="/images/sarah.png" alt="sarah Logo" style="width: 200px; height: auto;"/>
   <div>
     <strong><a href="/publication/sarah">Sarah: Hallucination Detection for Large Vision Language Models with Semantic Information Locator and Purifier in Uncertainty Quantification Method</a></strong>
     <br>
@@ -80,7 +84,7 @@ Publication
 Patent
 ------
 <div style="display: flex; align-items: center; gap: 20px;">
-  <img src="images/meta.png" alt="increminal Logo" style="width: 200px; height: auto;"/>
+  <img src="/images/meta.png" alt="increminal Logo" style="width: 200px; height: auto;"/>
   <div>
     <strong><a href="https://pss-system.cponline.cnipa.gov.cn/retrieveList?prevPageTit=changgui" target="_blank" rel="noopener noreferrer">A Target Detection Method and Device Based on an Incremental Learning Perception Model</a></strong>
     <br>
@@ -90,6 +94,3 @@ Patent
   </div>
 </div>
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
