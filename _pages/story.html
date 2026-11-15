@@ -86,11 +86,15 @@ sitemap: true
       font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase;
     }
     .nav-links a.is-active, .nav-links a:hover { color: var(--yellow); }
-    .hero { padding: 7vh 0 4.5rem; }
-    .hero-grid {
-      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.72fr);
-      gap: 3rem 4rem; align-items: end;
+    .hero {
+      position: relative;
+      padding: 9vh 0 4.5rem;
+      background:
+        linear-gradient(180deg, rgba(7, 6, 11, 0.25) 0%, rgba(7, 6, 11, 0.15) 46%, rgba(7, 6, 11, 0.78) 82%, #07060b 100%),
+        linear-gradient(90deg, rgba(7, 6, 11, 0.9) 0%, rgba(7, 6, 11, 0.72) 34%, rgba(7, 6, 11, 0.28) 62%, rgba(7, 6, 11, 0.38) 100%),
+        url("/images/hero-robots.jpg") center 46% / cover no-repeat;
     }
+    .hero-grid { max-width: 44rem; }
     .kicker {
       margin: 0 0 1.1rem; color: var(--yellow);
       letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.75rem;
@@ -120,20 +124,6 @@ sitemap: true
     }
     .role strong { display: block; margin-top: 0.2rem; font-weight: 600; }
     .role .zh { margin-top: 0.15rem; font-size: 0.82rem; color: var(--purple-soft); }
-    .frame { position: relative; padding: 0 18px 18px 0; }
-    .frame::before {
-      content: ""; position: absolute; inset: 18px 0 0 18px;
-      background: var(--purple); z-index: 0;
-    }
-    .frame img {
-      position: relative; z-index: 1; width: 100%; height: 460px;
-      object-fit: cover; object-position: center 18%;
-      border: 2px solid var(--yellow); background: var(--panel);
-    }
-    .frame figcaption {
-      position: relative; z-index: 1; margin: 0.7rem 0 0;
-      color: var(--muted); font-size: 0.85rem;
-    }
     .spine { margin: 3.2rem 0 0.8rem; color: var(--muted); }
     .beats {
       list-style: none; margin: 0; padding: 0;
@@ -239,10 +229,12 @@ sitemap: true
       .nav-inner { flex-wrap: wrap; min-height: 0; padding: 0.8rem 0; }
       .nav-links { gap: 0.85rem; flex-wrap: wrap; }
       .hero-grid, .chapter-grid, .facts, .beats { grid-template-columns: 1fr; }
-      .hero { padding-top: 3.5rem; }
-      .frame { max-width: 300px; padding: 0 14px 14px 0; }
-      .frame::before { inset: 14px 0 0 14px; }
-      .frame img { height: 340px; }
+      .hero {
+        padding-top: 4.5rem;
+        background:
+          linear-gradient(180deg, rgba(7, 6, 11, 0.78) 0%, rgba(7, 6, 11, 0.62) 48%, #07060b 100%),
+          url("/images/hero-robots.jpg") center 40% / cover no-repeat;
+      }
       .chapter { padding: 3.4rem 0; }
       .chapter-mark { position: static; }
       .num { font-size: 2.4rem; }
@@ -265,7 +257,8 @@ sitemap: true
   </header>
 
   <main id="top">
-    <section class="hero wrap">
+    <section class="hero">
+      <div class="wrap">
       <div class="hero-grid">
         <div>
           <p class="kicker">Physical AI · embodied intelligence</p>
@@ -285,10 +278,6 @@ sitemap: true
             </p>
           </div>
         </div>
-        <figure class="frame">
-          <img src="/images/profile.png" alt="Yue Fang">
-          <figcaption>Yue Fang · 方悦</figcaption>
-        </figure>
       </div>
       <p class="spine">One memory, three scales: a frame, a sentence, a training set.</p>
       <ol class="beats">
@@ -317,6 +306,7 @@ sitemap: true
           </a>
         </li>
       </ol>
+      </div>
     </section>
 
     <article class="chapter" id="frame">
