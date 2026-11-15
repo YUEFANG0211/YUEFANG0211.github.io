@@ -72,12 +72,35 @@ sitemap: true
       display: flex; align-items: center; gap: 1.25rem;
       min-height: 68px;
     }
+    .whoami { position: relative; margin-right: auto; }
     .brand {
       display: flex; align-items: baseline; gap: 0.55rem;
-      margin-right: auto; text-decoration: none;
+      text-decoration: none;
       font-family: var(--sans); font-weight: 600; letter-spacing: -0.02em;
       font-size: 1.15rem;
+      border-bottom: 1px solid transparent;
     }
+    .whoami:hover .brand,
+    .whoami:focus-within .brand,
+    .whoami.is-open .brand { border-bottom-color: var(--yellow); }
+    .whoami-card {
+      display: none;
+      position: absolute; top: calc(100% + 8px); left: 0; z-index: 30;
+      width: min(22rem, calc(100vw - 2rem));
+      padding: 0.85rem;
+      grid-template-columns: 84px minmax(0, 1fr);
+      gap: 0.7rem 0.85rem; align-items: center;
+      background: #120f1c;
+      border: 1px solid rgba(245, 197, 24, 0.45);
+      border-radius: 16px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+    }
+    .whoami-card::before {
+      content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px;
+    }
+    .whoami:hover .whoami-card,
+    .whoami:focus-within .whoami-card,
+    .whoami.is-open .whoami-card { display: grid; }
     .brand small {
       font-family: var(--zh); font-weight: 400; letter-spacing: 0;
       color: var(--yellow); font-size: 0.82rem;
@@ -88,12 +111,6 @@ sitemap: true
       font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase;
     }
     .nav-links a.is-active, .nav-links a:hover { color: var(--yellow); }
-    .nav-mail {
-      text-decoration: none; color: var(--black); background: var(--yellow);
-      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em;
-      padding: 0.38rem 0.75rem; border-radius: 999px;
-    }
-    .nav-mail:hover { background: var(--ink); }
     .hero {
       position: relative;
       padding: 9vh 0 4.5rem;
@@ -103,15 +120,13 @@ sitemap: true
         url("/images/hero-robots.jpg") 62% 42% / cover no-repeat;
     }
     .hero-grid { max-width: 68rem; }
-    .intro { display: flex; align-items: flex-start; gap: 1.15rem; max-width: none; margin: 0 0 1.7rem; }
-    .intro .kicker { margin-bottom: 0.4rem; }
-    .intro .zh { margin-top: 0.3rem; }
-    .portrait {
-      flex: none; width: 118px; height: 148px; object-fit: cover; object-position: center 16%;
-      border-radius: 16px; border: 2px solid var(--yellow); background: #120f1c;
+    .whoami-card .portrait {
+      width: 84px; height: 106px; object-fit: cover; object-position: center 16%;
+      border-radius: 12px; border: 2px solid var(--yellow); background: #07060b;
     }
-    .who { max-width: 40rem; margin: 0.2rem 0 0; font-size: 1.02rem; }
-    .contact { display: flex; flex-wrap: nowrap; gap: 0.45rem; margin: 0.85rem 0 0; }
+    .whoami-card .who { margin: 0; font-size: 0.95rem; line-height: 1.45; }
+    .whoami-card .zh { margin: 0.3rem 0 0; font-size: 0.82rem; }
+    .contact { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; grid-column: 1 / -1; }
     .contact a {
       text-decoration: none; color: var(--yellow); white-space: nowrap;
       border: 1px solid rgba(245, 197, 24, 0.7);
@@ -172,8 +187,8 @@ sitemap: true
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem;
     }
     .beats a {
-      display: flex; flex-direction: column; gap: 0.45rem;
-      min-height: 168px; padding: 1.15rem 1.15rem 1.25rem;
+      display: flex; flex-direction: column; gap: 0.35rem;
+      padding: 0.9rem 1rem 1rem;
       text-decoration: none; background: var(--panel);
       border: 1px solid rgba(109, 74, 255, 0.35);
     }
@@ -337,8 +352,6 @@ sitemap: true
       .chapter-mark { position: static; margin-bottom: 1.1rem; }
       .num { font-size: 2.4rem; }
       h1 { font-size: 1.7rem; line-height: 1.28; }
-      .intro { align-items: flex-start; }
-      .portrait { width: 88px; height: 112px; }
       .contact, .orgs { flex-wrap: wrap; }
       .orgs li { flex: 1 1 140px; }
     }
@@ -348,8 +361,23 @@ sitemap: true
   <div class="bar" id="bar"></div>
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top">Yue Fang <small>方悦</small></a>
-      <a class="nav-mail" href="mailto:yuefang979@gmail.com">Email</a>
+      <div class="whoami">
+        <a class="brand" href="#top" aria-expanded="false" aria-controls="whoami-card">Yue Fang <small>方悦</small></a>
+        <div class="whoami-card" id="whoami-card">
+          <img class="portrait" src="/images/profile.png" alt="Yue Fang">
+          <div>
+            <p class="who">Graduate student at Southeast University. Physical AI for cars and robots.</p>
+            <p class="zh">东南大学研究生。自动驾驶和机器人，都是具身智能。</p>
+          </div>
+          <nav class="contact" aria-label="Contact">
+            <a class="mail" href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a>
+            <a href="https://github.com/YUEFANG0211">GitHub</a>
+            <a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Scholar</a>
+            <a href="https://orcid.org/0009-0007-4469-789X">ORCID</a>
+            <a href="/assets/YueFang_CV.pdf">CV</a>
+          </nav>
+        </div>
+      </div>
       <nav class="nav-links" aria-label="Sections">
         <a href="#frame" data-spy>Frame</a>
         <a href="#sentence" data-spy>Sentence</a>
@@ -364,21 +392,6 @@ sitemap: true
       <div class="wrap">
       <div class="hero-grid">
         <div>
-          <div class="intro">
-            <img class="portrait" src="/images/profile.png" alt="Yue Fang">
-            <div>
-              <p class="kicker">Yue Fang · 方悦</p>
-              <p class="who">Graduate student at Southeast University. Physical AI for cars and robots.</p>
-              <p class="zh">东南大学研究生。自动驾驶和机器人，都是具身智能。</p>
-              <nav class="contact" aria-label="Contact">
-                <a class="mail" href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a>
-                <a href="https://github.com/YUEFANG0211">GitHub</a>
-                <a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Scholar</a>
-                <a href="https://orcid.org/0009-0007-4469-789X">ORCID</a>
-                <a href="/assets/YueFang_CV.pdf">CV</a>
-              </nav>
-            </div>
-          </div>
           <h1>Before a body acts,<br>someone decides what it is allowed to <em>remember</em>.</h1>
           <p class="zh">具身智能要行动，得先有人决定它能记住什么。</p>
           <p class="dek">I build that memory. A car and a robot are the same kind of intelligence: a body in the world. I decide which experience it may keep.</p>
@@ -412,18 +425,6 @@ sitemap: true
               <span><strong>BJTU</strong><small>2021–25 · B.Eng.</small></span>
             </li>
           </ul>
-          <div class="roles">
-            <p class="role now">
-              <span>Now</span>
-              <strong>ByteDance · embodied robot data</strong>
-              <span class="zh">字节跳动 · 具身数据</span>
-            </p>
-            <p class="role">
-              <span>The field</span>
-              <strong>Physical AI · driving and robots</strong>
-              <span class="zh">自动驾驶与机器人，同属具身智能</span>
-            </p>
-          </div>
         </div>
       </div>
       <p class="spine">One memory, three scales: a frame, a sentence, a training set.</p>
@@ -820,6 +821,22 @@ sitemap: true
       }
       document.addEventListener("scroll", onScroll, { passive: true });
       onScroll();
+
+      var who = document.querySelector(".whoami");
+      var brand = who && who.querySelector(".brand");
+      if (who && brand) {
+        brand.addEventListener("click", function (event) {
+          if (!window.matchMedia("(hover: none)").matches) return;
+          event.preventDefault();
+          var open = who.classList.toggle("is-open");
+          brand.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        document.addEventListener("click", function (event) {
+          if (who.contains(event.target)) return;
+          who.classList.remove("is-open");
+          brand.setAttribute("aria-expanded", "false");
+        });
+      }
 
       Array.prototype.forEach.call(document.querySelectorAll(".tile"), function (tile) {
         var btn = tile.querySelector(".tile-hit");
