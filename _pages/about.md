@@ -41,7 +41,7 @@ Experience
 </div>
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
   <div>
-    <strong>COWA · 酷哇科技</strong><br>
+    <strong>COOWA · 酷哇科技</strong><br>
     Data harness for autonomous-driving data, 2026.04 ~ 2026.06
   </div>
 </div>
