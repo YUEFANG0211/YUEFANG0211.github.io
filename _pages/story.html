@@ -88,6 +88,12 @@ sitemap: true
       font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase;
     }
     .nav-links a.is-active, .nav-links a:hover { color: var(--yellow); }
+    .nav-mail {
+      text-decoration: none; color: var(--black); background: var(--yellow);
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em;
+      padding: 0.38rem 0.75rem; border-radius: 999px;
+    }
+    .nav-mail:hover { background: var(--ink); }
     .hero {
       position: relative;
       padding: 9vh 0 4.5rem;
@@ -97,7 +103,23 @@ sitemap: true
         url("/images/hero-robots.jpg") 62% 42% / cover no-repeat;
     }
     .hero-grid { max-width: 68rem; }
-    .who { max-width: 40rem; margin: 0.2rem 0 1rem; font-size: 1.02rem; }
+    .intro { display: flex; align-items: center; gap: 1.15rem; max-width: 46rem; margin-bottom: 1.35rem; }
+    .intro .kicker { margin-bottom: 0.4rem; }
+    .intro .zh { margin-top: 0.3rem; }
+    .portrait {
+      flex: none; width: 118px; height: 148px; object-fit: cover; object-position: center 16%;
+      border-radius: 16px; border: 2px solid var(--yellow); background: #120f1c;
+    }
+    .who { max-width: 40rem; margin: 0.2rem 0 0; font-size: 1.02rem; }
+    .contact { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.85rem 0 0; }
+    .contact a {
+      text-decoration: none; color: var(--yellow);
+      border: 1px solid rgba(245, 197, 24, 0.7);
+      border-radius: 999px; padding: 0.28rem 0.7rem;
+      font-size: 0.82rem; line-height: 1.3;
+    }
+    .contact a.mail { background: var(--yellow); color: var(--black); font-weight: 600; border-color: var(--yellow); }
+    .contact a:hover { background: var(--yellow); color: var(--black); }
     .orgs {
       list-style: none; display: flex; flex-wrap: wrap; gap: 0.6rem;
       margin: 0 0 1.8rem; padding: 0;
@@ -318,6 +340,8 @@ sitemap: true
       .chapter-mark { position: static; margin-bottom: 1.1rem; }
       .num { font-size: 2.4rem; }
       h1 { font-size: 1.7rem; line-height: 1.28; }
+      .intro { align-items: flex-start; }
+      .portrait { width: 88px; height: 112px; }
     }
   </style>
 </head>
@@ -326,6 +350,7 @@ sitemap: true
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="#top">Yue Fang <small>方悦</small></a>
+      <a class="nav-mail" href="mailto:yuefang979@gmail.com">Email</a>
       <nav class="nav-links" aria-label="Sections">
         <a href="#frame" data-spy>Frame</a>
         <a href="#sentence" data-spy>Sentence</a>
@@ -340,9 +365,21 @@ sitemap: true
       <div class="wrap">
       <div class="hero-grid">
         <div>
-          <p class="kicker">Yue Fang · 方悦</p>
-          <p class="who">Graduate student at Southeast University. Physical AI for cars and robots.</p>
-          <p class="zh">东南大学研究生。自动驾驶和机器人，都是具身智能。</p>
+          <div class="intro">
+            <img class="portrait" src="/images/profile.png" alt="Yue Fang">
+            <div>
+              <p class="kicker">Yue Fang · 方悦</p>
+              <p class="who">Graduate student at Southeast University. Physical AI for cars and robots.</p>
+              <p class="zh">东南大学研究生。自动驾驶和机器人，都是具身智能。</p>
+              <nav class="contact" aria-label="Contact">
+                <a class="mail" href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a>
+                <a href="https://github.com/YUEFANG0211">GitHub</a>
+                <a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Scholar</a>
+                <a href="https://orcid.org/0009-0007-4469-789X">ORCID</a>
+                <a href="/assets/YueFang_CV.pdf">CV</a>
+              </nav>
+            </div>
+          </div>
           <ul class="orgs">
             <li>
               <img src="/images/seed.png" alt="ByteDance Seed">
