@@ -5,7 +5,7 @@ author_profile: true
 ---
 This page is the plain record. The story is on the [homepage](/).
 
-I am Yue Fang (方悦), a graduate student at the School of Cyber Science and Engineering, Southeast University, advised by Zhang Jing. I work on data for machines that move: robot data at ByteDance now, and autonomous-driving data algorithms at NIO before that. My research looks at hallucination in vision-language models, and at how that failure spreads in multi-agent systems.
+I am Yue Fang (方悦), a graduate student at the School of Cyber Science and Engineering, Southeast University, advised by Zhang Jing in the Trustworthy AI Security group. I work on memory for physical AI: what an embodied agent, a car or a robot, is allowed to remember. That runs from incremental perception, through hallucination in vision-language and multi-agent systems, to the data harness behind autonomous driving and robotics. I now work on embodied robot data at ByteDance.
 <br>
 CV: [Yue Fang](../assets/YueFang_CV.pdf)
 <br>
@@ -36,21 +36,27 @@ Experience
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
   <div>
     <strong>ByteDance</strong><br>
-    Robot data, current
+    Embodied robot data, current
+  </div>
+</div>
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
+  <div>
+    <strong>COWA · 酷哇科技</strong><br>
+    Data harness for autonomous-driving data, 2026.04 ~ 2026.06
   </div>
 </div>
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
   <img src="/images/nio.png" alt="NIO Logo" style="width: 80px; height: auto;"/>
   <div>
     <strong>NIO</strong><br>
-    Data Algorithms Department - Vehicle-end Mining Group, 2025.02 ~ 2025.06 
+    Data Algorithms Department - Vehicle-end Mining Group, 2025.02 ~ 2025.06
   </div>
 </div>
 <div style="display: flex; align-items: center; gap: 20px;">
   <img src="/images/cec.png" alt="CEC Logo" style="width: 80px; height: auto;"/>
   <div>
-    <strong>CEC</strong><br>
-    Intelligent Applications Research and Development Center - Large Model Data Development Group, 2025.01 ~ 2025.02
+    <strong>China Electronics Cloud</strong><br>
+    Hallucination audit for large-model generation, 2024.12 ~ 2025.02
   </div>
 </div>
 <div style="display: flex; align-items: center; gap: 20px;">
@@ -80,6 +86,16 @@ Publication
     IMAVIS2026 | <a href="https://github.com/YUEFANG0211/Sarah">code</a>
   </div>
 </div>
+
+**Mitigating bias and hallucination in multi-agent communication**
+<br>
+<strong>Fang Yue</strong>, and collaborators. First author. AAAI, in review.
+<br>
+Explicit and implicit propagation of social bias across agents, and ways to hold it down.
+
+**Adversarial semantic camouflage for multi-agent systems**
+<br>
+Fourth author. ACSAC, in review.
 
 Patent
 ------

@@ -9,13 +9,13 @@ sitemap: true
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yue Fang — Data for machines that move</title>
-  <meta name="description" content="Yue Fang works on data for machines that move. Previously autonomous-driving data algorithms at NIO. Now robot data at ByteDance.">
+  <title>Yue Fang — Physical AI, and what a body is allowed to remember</title>
+  <meta name="description" content="Yue Fang works on memory for physical AI: incremental perception, hallucination, and the data harness behind autonomous driving and robotics.">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://yuefang0211.github.io/">
   <link rel="icon" href="/images/favicon.svg">
-  <meta property="og:title" content="Yue Fang — Data for machines that move">
-  <meta property="og:description" content="From the rare frame in a fleet of cars to the whole action of a robot.">
+  <meta property="og:title" content="Yue Fang — Physical AI, and what a body is allowed to remember">
+  <meta property="og:description" content="Autonomous driving and robotics, one question: which experience is an embodied agent allowed to keep?">
   <meta property="og:image" content="https://yuefang0211.github.io/images/profile.png">
   <meta property="og:url" content="https://yuefang0211.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -215,11 +215,12 @@ sitemap: true
     }
     .close .zh { color: var(--purple-deep); opacity: 1; }
     .record { padding: 4.5rem 0 3rem; }
-    .facts { display: grid; grid-template-columns: 1.15fr 1fr 0.85fr; gap: 2rem; }
+    .facts { display: grid; grid-template-columns: 1.05fr 0.9fr 1.15fr; gap: 2rem; }
     .facts h2 {
-      margin: 0 0 1rem; font-family: var(--sans); font-weight: 600;
+      margin: 1.6rem 0 1rem; font-family: var(--sans); font-weight: 600;
       font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--yellow);
     }
+    .facts div > h2:first-child { margin-top: 0; }
     .facts ul { list-style: none; margin: 0; padding: 0; }
     .facts li { margin: 0 0 1.05rem; }
     .facts li strong { display: block; font-weight: 600; }
@@ -255,9 +256,9 @@ sitemap: true
     <div class="wrap nav-inner">
       <a class="brand" href="#top">Yue Fang <small>方悦</small></a>
       <nav class="nav-links" aria-label="Sections">
-        <a href="#road" data-spy>Road</a>
-        <a href="#doubt" data-spy>Doubt</a>
-        <a href="#hand" data-spy>Hand</a>
+        <a href="#frame" data-spy>Frame</a>
+        <a href="#sentence" data-spy>Sentence</a>
+        <a href="#set" data-spy>Set</a>
         <a href="#record" data-spy>Record</a>
       </nav>
     </div>
@@ -267,20 +268,20 @@ sitemap: true
     <section class="hero wrap">
       <div class="hero-grid">
         <div>
-          <p class="kicker">Data for machines that move</p>
-          <h1>Before a machine moves,<br>someone decides what<br>it is allowed to <em>remember</em>.</h1>
-          <p class="zh">机器要动起来，得先有人决定它能记住什么。</p>
-          <p class="dek">I work on that decision. At NIO it was the rare frame in a fleet of cars. At ByteDance it is the whole action of a robot.</p>
+          <p class="kicker">Physical AI · embodied intelligence</p>
+          <h1>Before a body acts,<br>someone decides what<br>it is allowed to <em>remember</em>.</h1>
+          <p class="zh">具身智能要行动，得先有人决定它能记住什么。</p>
+          <p class="dek">I build that memory. A car and a robot are the same kind of intelligence: a body in the world. I decide which experience it may keep.</p>
           <div class="roles">
             <p class="role now">
               <span>Now</span>
-              <strong>ByteDance · robot data</strong>
-              <span class="zh">字节跳动 · 机器人数据</span>
+              <strong>ByteDance · embodied robot data</strong>
+              <span class="zh">字节跳动 · 具身数据</span>
             </p>
             <p class="role">
-              <span>Before</span>
-              <strong>NIO · driving data algorithms</strong>
-              <span class="zh">蔚来 · 自动驾驶数据算法</span>
+              <span>The field</span>
+              <strong>Physical AI · driving and robots</strong>
+              <span class="zh">自动驾驶与机器人，同属具身智能</span>
             </p>
           </div>
         </div>
@@ -289,52 +290,51 @@ sitemap: true
           <figcaption>Yue Fang · 方悦</figcaption>
         </figure>
       </div>
-      <p class="spine">One question, three subjects: a car, a model that talks, a robot hand.</p>
+      <p class="spine">One memory, three scales: a frame, a sentence, a training set.</p>
       <ol class="beats">
         <li>
-          <a href="#road">
+          <a href="#frame">
             <span class="n">01</span>
-            <strong>The road</strong>
-            <span>Keep the rare frame.</span>
-            <span class="zh">把稀有的那一帧留下。</span>
+            <strong>The frame</strong>
+            <span>Let the body learn what is new.</span>
+            <span class="zh">新的要能进来，旧的还得留着。</span>
           </a>
         </li>
         <li>
-          <a href="#doubt">
+          <a href="#sentence">
             <span class="n">02</span>
-            <strong>The doubt</strong>
-            <span>Catch the fluent mistake.</span>
-            <span class="zh">抓住说得很顺的错话。</span>
+            <strong>The sentence</strong>
+            <span>What it says has to be what it saw.</span>
+            <span class="zh">说出来的，得是它看见的。</span>
           </a>
         </li>
         <li>
-          <a href="#hand">
+          <a href="#set">
             <span class="n">03</span>
-            <strong>The hand</strong>
-            <span>Keep the whole action.</span>
-            <span class="zh">把整段动作留下。</span>
+            <strong>The set</strong>
+            <span>Keep the experience worth learning.</span>
+            <span class="zh">留下值得学的那一整库经验。</span>
           </a>
         </li>
       </ol>
     </section>
 
-    <article class="chapter" id="road">
+    <article class="chapter" id="frame">
       <div class="wrap chapter-grid">
         <header class="chapter-mark">
           <span class="num">01</span>
-          <h2>The road</h2>
-          <p class="mark-line">Keep the rare frame.</p>
-          <p class="zh">把稀有的那一帧留下。</p>
+          <h2>The frame</h2>
+          <p class="mark-line">Let the body learn what is new.</p>
+          <p class="zh">新的要能进来，旧的还得留着。</p>
         </header>
         <div class="chapter-body">
-          <p>A car already carries cameras. The work is deciding which moment in the fleet gets to change the model.</p>
-          <p>From February to June 2025 I was in NIO’s Data Algorithms department, in the vehicle-end mining group. The algorithms searched driving the cars had already done: a cut-in, a strange obstacle, a kind of object the previous model had barely seen. The frame that teaches something is usually the uncommon one.</p>
-          <p>Two shorter stops were the way up. Through the second half of 2024 I sat with Wang Hong’s group at Tsinghua’s School of Vehicle and Mobility, next to people building the vehicle itself. In January 2025 I was at CEC, in a large-model data group, watching a training set get assembled before any model runs. By the time I reached the mining group, driving data already felt like an argument the fleet was making.</p>
+          <p>Physical AI starts with a camera on a body. The body has to notice what it has not met, and still know the road it already drives.</p>
+          <p>From May to November 2024 I worked in Wang Hong’s group at Tsinghua’s School of Vehicle and Mobility, on visual perception for autonomous driving. Incremental learning let the detector take in a new target and keep the road it already knew. The same months, a simulated robot driven by SLAM made the point literal: the camera was attached to something that moves.</p>
           <figure class="exhibit">
             <img src="/images/meta.png" alt="A street scene read by a stereo perception system, with boxes on cars, riders, and pedestrians.">
             <figcaption>
-              The same street, read twice. Perception, from the driving side of this story.
-              <span class="zh">同一条街，读两遍。</span>
+              One street, read as a scene a body has to act in.
+              <span class="zh">同一条街，是身体要应对的一个场景。</span>
             </figcaption>
           </figure>
           <a class="card" href="https://pss-system.cponline.cnipa.gov.cn/retrieveList?prevPageTit=changgui" target="_blank" rel="noopener noreferrer">
@@ -347,18 +347,19 @@ sitemap: true
       </div>
     </article>
 
-    <article class="chapter band" id="doubt">
+    <article class="chapter band" id="sentence">
       <div class="wrap chapter-grid">
         <header class="chapter-mark">
           <span class="num">02</span>
-          <h2>The doubt</h2>
-          <p class="mark-line">Catch the fluent mistake.</p>
-          <p class="zh">抓住说得很顺的错话。</p>
+          <h2>The sentence</h2>
+          <p class="mark-line">What it says has to be what it saw.</p>
+          <p class="zh">说出来的，得是它看见的。</p>
         </header>
         <div class="chapter-body">
-          <p>A model can call a lighthouse a farm, in a perfectly calm sentence. The figure on this page is from Sarah. The caption is fluent, and it is wrong.</p>
-          <p>Since September 2025 I have been a graduate student at Southeast University, School of Cyber Science and Engineering, advised by Zhang Jing. Sarah detects hallucination in large vision-language models from a single generation. A locator finds where the semantic claim sits. A purifier holds that claim apart from tokens that only sound related. Uncertainty is read from the distribution the model already produced.</p>
-          <p>A mined driving frame and a robot episode fail in the same way when the model is sure about something it did not see. I want that doubt kept inside the system, especially when several agents share one plan and one of them is certain. The write-up is in review at IMAVIS 2026. The code is public.</p>
+          <p>A vision-language model can call a lighthouse a farm, in a perfectly calm sentence. On a car or a robot, that sentence becomes a reason to brake, or to grasp.</p>
+          <p>Sarah is my answer for one model and one generation. A locator finds where the semantic claim sits. A purifier holds it apart from tokens that only sound related. Uncertainty is read from the distribution the model already produced. It is my undergraduate thesis, in review at IMAVIS 2026, and the code is public.</p>
+          <p>The same failure showed up in a writing system. From December 2024 to February 2025, at China Electronics Cloud, I built a structured checker on Qwen for biographies and chronicles: name the hallucination, score it, and propose a correction.</p>
+          <p>A wrong sentence also travels. Since starting graduate school at Southeast University, with Zhang Jing in the Trustworthy AI Security group, I have been writing a first-author paper, in review at AAAI, on how social bias moves through the explicit and implicit paths of a multi-agent conversation, and how to hold it down. When several agents share one plan for a body, one confident mistake becomes the plan.</p>
           <figure class="exhibit">
             <img src="/images/sarah.png" alt="Sarah diagram: a seagull by a lighthouse is captioned as a farm, then semantic claims are located, purified, and checked for hallucination.">
             <figcaption>
@@ -367,26 +368,28 @@ sitemap: true
             </figcaption>
           </figure>
           <a class="card" href="https://github.com/YUEFANG0211/Sarah">
-            <span class="card-kicker">Paper · code</span>
+            <span class="card-kicker">Paper · code · first author</span>
             <strong>Sarah</strong>
             <span class="card-meta">Hallucination detection for large vision-language models · IMAVIS 2026</span>
-            <span class="zh">大型视觉语言模型的幻觉检测</span>
+            <span class="zh">大型视觉语言模型的幻觉检测与量化</span>
           </a>
         </div>
       </div>
     </article>
 
-    <article class="chapter" id="hand">
+    <article class="chapter" id="set">
       <div class="wrap chapter-grid">
         <header class="chapter-mark">
           <span class="num">03</span>
-          <h2>The hand</h2>
-          <p class="mark-line">Keep the whole action.</p>
-          <p class="zh">把整段动作留下。</p>
+          <h2>The set</h2>
+          <p class="mark-line">Keep the experience worth learning.</p>
+          <p class="zh">留下值得学的那一整库经验。</p>
         </header>
         <div class="chapter-body">
-          <p>I now work on robot data at ByteDance.</p>
-          <p>A drive is a path through traffic. A robot episode is a task that has to end: look, reach, close, place, and try again when the first attempt misses. The record has to hold the intention together with the pixels. The camera looks at a table, a bin, a handle, another robot.</p>
+          <p>A body learns from a set of experience. I have built that set for cars, and I now build it for robots. Someone has to decide the mix, or the policy learns the wrong world.</p>
+          <p>At NIO, from February to June 2025, I was in the vehicle-end mining group of the autonomous-driving data team. The work was to construct driving experience. Reinforcement learning, self-play, and feedback from the environment produced data for traffic lights, road furniture, and planning. In the same months I joined the VLA pre-research, testing whether RT-style and A0-style models could drive on that experience.</p>
+          <p>At COWA, from April to June 2026, I built a data harness for end-to-end driving. It watched the training mix and moved it: which behaviors were too rare, which samples were too easy, what ratio the model still needed. Beside the harness, I explored a world model for predicting driving behavior and for generating 3D driving data in simulation.</p>
+          <p>At ByteDance I work on embodied robot data. A drive is a path through traffic. A robot episode is a task a body has to finish.</p>
           <ol class="episode" aria-label="An episode">
             <li>Look <span class="zh">看</span></li>
             <li>Reach <span class="zh">伸手</span></li>
@@ -394,16 +397,15 @@ sitemap: true
             <li>Place <span class="zh">放下</span></li>
             <li class="miss">Recover <span class="zh">再试</span></li>
           </ol>
-          <p>At NIO the unit was a scene the fleet should keep. Here the unit is an episode a policy should be allowed to learn from: complete enough to carry the goal, honest enough to include the miss.</p>
-          <p>The machine changed. The question stayed.</p>
+          <p>The set has to say what the body intended, include the miss, and keep the skills varied enough to learn from. A car and a robot ask for that same memory.</p>
         </div>
       </div>
     </article>
 
     <section class="close" id="close">
       <div class="wrap">
-        <p class="pull">Before it moves, what does the data remember?</p>
-        <p class="zh">在它动之前，数据记住了什么？</p>
+        <p class="pull">Before a body acts, what is it allowed to remember?</p>
+        <p class="zh">在身体行动之前，它被允许记住什么？</p>
       </div>
     </section>
 
@@ -413,20 +415,24 @@ sitemap: true
           <h2>Path</h2>
           <ul>
             <li>
-              <strong>ByteDance · robot data</strong>
-              <span class="sub">Now · 字节跳动</span>
+              <strong>ByteDance · embodied robot data</strong>
+              <span class="sub">Now · 字节跳动 · 具身数据</span>
             </li>
             <li>
-              <strong>NIO · vehicle-end mining</strong>
-              <span class="sub">2025.02 – 2025.06 · 蔚来数据算法部</span>
+              <strong>COWA · data harness</strong>
+              <span class="sub">2026.04 – 2026.06 · 酷哇科技 · 驾驶数据分布</span>
             </li>
             <li>
-              <strong>CEC · large-model data</strong>
-              <span class="sub">2025.01 – 2025.02</span>
+              <strong>NIO · driving data algorithms</strong>
+              <span class="sub">2025.02 – 2025.06 · 蔚来 · 车端挖掘</span>
             </li>
             <li>
-              <strong>Tsinghua · Wang Hong’s group</strong>
-              <span class="sub">2024.05 – 2024.11 · 车辆与运载学院</span>
+              <strong>China Electronics Cloud</strong>
+              <span class="sub">2024.12 – 2025.02 · 幻觉审核</span>
+            </li>
+            <li>
+              <strong>Tsinghua · incremental perception</strong>
+              <span class="sub">2024.05 – 2024.11 · 王红老师组</span>
             </li>
           </ul>
         </div>
@@ -435,7 +441,7 @@ sitemap: true
           <ul>
             <li>
               <strong>Southeast University</strong>
-              <span class="sub">Cyber Science and Engineering · graduate</span>
+              <span class="sub">Cyber Science · M.S. · Trustworthy AI Security</span>
               <span class="sub">东南大学 · 导师张晶 · 2025.09 –</span>
             </li>
             <li>
@@ -446,6 +452,26 @@ sitemap: true
           </ul>
         </div>
         <div>
+          <h2>Writing</h2>
+          <ul>
+            <li>
+              <strong>Bias in multi-agent communication</strong>
+              <span class="sub">First author · AAAI, in review</span>
+              <span class="sub">多智能体通信中的偏见幻觉</span>
+            </li>
+            <li>
+              <a href="https://github.com/YUEFANG0211/Sarah"><strong>Sarah</strong></a>
+              <span class="sub">First author · IMAVIS 2026</span>
+            </li>
+            <li>
+              <strong>Semantic camouflage for agents</strong>
+              <span class="sub">Fourth author · ACSAC, in review</span>
+            </li>
+            <li>
+              <strong>Incremental perception patent</strong>
+              <span class="sub">CN202411715425</span>
+            </li>
+          </ul>
           <h2>Links</h2>
           <ul>
             <li><a href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a></li>
