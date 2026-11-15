@@ -20,7 +20,7 @@ sitemap: true
   <meta property="og:url" content="https://yuefang0211.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500&family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,520&family=Noto+Sans+SC:wght@400;500&family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --black: #07060b;
@@ -92,20 +92,21 @@ sitemap: true
       background:
         linear-gradient(180deg, rgba(7, 6, 11, 0.25) 0%, rgba(7, 6, 11, 0.15) 46%, rgba(7, 6, 11, 0.78) 82%, #07060b 100%),
         linear-gradient(90deg, rgba(7, 6, 11, 0.9) 0%, rgba(7, 6, 11, 0.72) 34%, rgba(7, 6, 11, 0.28) 62%, rgba(7, 6, 11, 0.38) 100%),
-        url("/images/hero-robots.jpg") center 46% / cover no-repeat;
+        url("/images/hero-robots.jpg") 62% 42% / cover no-repeat;
     }
-    .hero-grid { max-width: 44rem; }
+    .hero-grid { max-width: 68rem; }
     .kicker {
       margin: 0 0 1.1rem; color: var(--yellow);
       letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.75rem;
     }
     h1 {
-      margin: 0; max-width: 18em;
-      font-family: var(--display); font-weight: 800;
-      font-size: clamp(2.8rem, 6vw, 5.5rem);
-      line-height: 0.94; letter-spacing: -0.045em;
+      margin: 0; max-width: none;
+      font-family: "Fraunces", "Iowan Old Style", Palatino, serif;
+      font-weight: 560;
+      font-size: clamp(1.85rem, 3.15vw, 2.85rem);
+      line-height: 1.22; letter-spacing: -0.015em;
     }
-    h1 em { font-style: normal; color: var(--yellow); }
+    h1 em { font-style: italic; font-weight: 520; color: var(--yellow); }
     .zh {
       margin: 0.85rem 0 0;
       font-family: var(--zh); font-size: 0.95rem; line-height: 1.55;
@@ -233,12 +234,12 @@ sitemap: true
         padding-top: 4.5rem;
         background:
           linear-gradient(180deg, rgba(7, 6, 11, 0.78) 0%, rgba(7, 6, 11, 0.62) 48%, #07060b 100%),
-          url("/images/hero-robots.jpg") center 40% / cover no-repeat;
+          url("/images/hero-robots.jpg") 62% 40% / cover no-repeat;
       }
       .chapter { padding: 3.4rem 0; }
       .chapter-mark { position: static; }
       .num { font-size: 2.4rem; }
-      h1 { font-size: 2.7rem; }
+      h1 { font-size: 1.7rem; line-height: 1.28; }
     }
   </style>
 </head>
@@ -262,7 +263,7 @@ sitemap: true
       <div class="hero-grid">
         <div>
           <p class="kicker">Physical AI · embodied intelligence</p>
-          <h1>Before a body acts,<br>someone decides what<br>it is allowed to <em>remember</em>.</h1>
+          <h1>Before a body acts,<br>someone decides what it is allowed to <em>remember</em>.</h1>
           <p class="zh">具身智能要行动，得先有人决定它能记住什么。</p>
           <p class="dek">I build that memory. A car and a robot are the same kind of intelligence: a body in the world. I decide which experience it may keep.</p>
           <div class="roles">
