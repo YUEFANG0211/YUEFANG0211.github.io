@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">NIO driving data</title>
+  <desc id="desc">Reinforcement learning compared with supervised finetuning, driving data for long-tail scenes and chain-of-thought, and VLA pre-research on RT and A0.</desc>
+  <rect width="1600" height="1000" fill="#f7f4ee"/>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <g>
+      <rect x="40" y="40" width="490" height="920" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
+      <text x="70" y="96" fill="#6d4aff" font-size="28" font-weight="700">RL vs SFT</text>
+      <text x="70" y="136" fill="#5e564c" font-size="20">红绿灯 · 交通设施 · 路径规划</text>
+      <rect x="150" y="200" width="270" height="360" rx="12" fill="#120f1c"/>
+      <rect x="262" y="200" width="46" height="360" fill="#2a1466"/>
+      <rect x="150" y="350" width="270" height="46" fill="#2a1466"/>
+      <g transform="translate(196,250)">
+        <rect width="36" height="96" rx="8" fill="#1c1730" stroke="#f5c518"/>
+        <circle cx="18" cy="20" r="8" fill="#e23b3b"/>
+        <circle cx="18" cy="48" r="8" fill="#f5c518"/>
+        <circle cx="18" cy="76" r="8" fill="#3dcb7a"/>
+      </g>
+      <rect x="360" y="300" width="28" height="70" rx="4" fill="#f5c518"/>
+      <text x="150" y="610" fill="#5e564c" font-size="20">同一驾驶任务</text>
+      <rect x="70" y="660" width="180" height="230" rx="14" fill="#f3f0ea" stroke="#d9d3c7"/>
+      <text x="160" y="720" text-anchor="middle" fill="#5e564c" font-size="26" font-weight="700">SFT</text>
+      <rect x="108" y="760" width="104" height="14" rx="7" fill="#d9d3c7"/>
+      <rect x="108" y="760" width="58" height="14" rx="7" fill="#8d8796"/>
+      <text x="160" y="830" text-anchor="middle" fill="#5e564c" font-size="18">基线</text>
+      <rect x="280" y="660" width="210" height="230" rx="14" fill="#fff8dc" stroke="#f5c518" stroke-width="3"/>
+      <text x="385" y="720" text-anchor="middle" fill="#1c1730" font-size="26" font-weight="700">RL</text>
+      <rect x="328" y="760" width="114" height="14" rx="7" fill="#f3e7a8"/>
+      <rect x="328" y="760" width="100" height="14" rx="7" fill="#f5c518"/>
+      <text x="385" y="830" text-anchor="middle" fill="#1c1730" font-size="18">效果更好</text>
+    </g>
+    <g>
+      <rect x="555" y="40" width="490" height="920" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
+      <text x="585" y="96" fill="#6d4aff" font-size="28" font-weight="700">Driving data</text>
+      <text x="585" y="136" fill="#5e564c" font-size="20">为训练补上还缺的样本</text>
+      <g>
+        <rect x="595" y="200" width="410" height="210" rx="14" fill="#f6f3ff" stroke="#6d4aff"/>
+        <text x="625" y="255" fill="#1c1730" font-size="26" font-weight="700">Long-tail</text>
+        <text x="625" y="300" fill="#5e564c" font-size="20">长尾场景</text>
+        <circle cx="910" cy="300" r="46" fill="#2a1466"/>
+        <text x="910" y="308" text-anchor="middle" fill="#f5c518" font-size="22" font-weight="700">rare</text>
+      </g>
+      <g>
+        <rect x="595" y="440" width="410" height="210" rx="14" fill="#f6f3ff" stroke="#6d4aff"/>
+        <text x="625" y="495" fill="#1c1730" font-size="26" font-weight="700">CoT</text>
+        <text x="625" y="540" fill="#5e564c" font-size="20">推理数据</text>
+        <g fill="#6d4aff">
+          <circle cx="820" cy="560" r="16"/><circle cx="890" cy="560" r="16"/><circle cx="960" cy="560" r="16"/>
+        </g>
+        <text x="820" y="566" text-anchor="middle" fill="#fff" font-size="16">1</text>
+        <text x="890" y="566" text-anchor="middle" fill="#fff" font-size="16">2</text>
+        <text x="960" y="566" text-anchor="middle" fill="#fff" font-size="16">3</text>
+      </g>
+      <g>
+        <rect x="595" y="680" width="410" height="230" rx="14" fill="#f6f3ff" stroke="#6d4aff"/>
+        <text x="625" y="740" fill="#1c1730" font-size="26" font-weight="700">Multi-dimension</text>
+        <text x="625" y="786" fill="#5e564c" font-size="20">多维度扩展</text>
+        <rect x="800" y="760" width="70" height="90" rx="8" fill="#6d4aff"/>
+        <rect x="884" y="790" width="70" height="60" rx="8" fill="#b9a6ff"/>
+        <rect x="760" y="820" width="50" height="40" rx="8" fill="#f5c518"/>
+      </g>
+    </g>
+    <g>
+      <rect x="1070" y="40" width="490" height="920" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
+      <text x="1100" y="96" fill="#6d4aff" font-size="28" font-weight="700">VLA pre-research</text>
+      <text x="1100" y="136" fill="#5e564c" font-size="20">驾驶领域的 RT / A0</text>
+      <rect x="1120" y="210" width="390" height="250" rx="16" fill="#120f1c"/>
+      <path d="M1160 400 L1315 280 L1470 400" fill="none" stroke="#f5c518" stroke-width="8"/>
+      <rect x="1240" y="390" width="150" height="40" rx="8" fill="#6d4aff"/>
+      <text x="1315" y="418" text-anchor="middle" fill="#fff" font-size="18">camera</text>
+      <path d="M1315 480 L1315 540" stroke="#6d4aff" stroke-width="4" marker-end="url(#arrow)"/>
+      <rect x="1140" y="560" width="160" height="120" rx="14" fill="#2a1466"/>
+      <text x="1220" y="630" text-anchor="middle" fill="#fff" font-size="32" font-weight="700">RT</text>
+      <rect x="1330" y="560" width="160" height="120" rx="14" fill="#2a1466"/>
+      <text x="1410" y="630" text-anchor="middle" fill="#f5c518" font-size="32" font-weight="700">A0</text>
+      <text x="1315" y="760" text-anchor="middle" fill="#1c1730" font-size="22">看图 · 说话 · 动作</text>
+      <rect x="1160" y="810" width="310" height="90" rx="12" fill="#fff8dc" stroke="#f5c518"/>
+      <text x="1315" y="864" text-anchor="middle" fill="#1c1730" font-size="22">验证能否用于驾驶</text>
+    </g>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#6d4aff"/>
+    </marker>
+  </defs>
+</svg>

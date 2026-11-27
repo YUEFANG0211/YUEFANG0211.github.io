@@ -9,13 +9,13 @@ sitemap: true
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yue Fang — Physical AI, and what a body is allowed to remember</title>
-  <meta name="description" content="Yue Fang works on memory for physical AI: incremental perception, hallucination, and the data harness behind autonomous driving and robotics.">
+  <title>Yue Fang — Data for driving and robots</title>
+  <meta name="description" content="Yue Fang is a master’s student at Southeast University, working on driving and robot data, VLM hallucination, and trustworthy multi-agent systems.">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://yuefang0211.github.io/">
   <link rel="icon" href="/images/favicon.svg">
-  <meta property="og:title" content="Yue Fang — Physical AI, and what a body is allowed to remember">
-  <meta property="og:description" content="Autonomous driving and robotics, one question: which experience is an embodied agent allowed to keep?">
+  <meta property="og:title" content="Yue Fang — Data for driving and robots">
+  <meta property="og:description" content="Driving and robot data, VLM hallucination, and trustworthy multi-agent systems.">
   <meta property="og:image" content="https://yuefang0211.github.io/images/profile.png">
   <meta property="og:url" content="https://yuefang0211.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -272,6 +272,10 @@ sitemap: true
     .tile-more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.28s ease; }
     .tile-more-inner { overflow: hidden; min-height: 0; padding: 0 1rem; }
     .tile-more p { margin: 0 0 0.7rem; color: var(--muted); font-size: 0.95rem; }
+    .tile-more ul { margin: 0 0 0.85rem; padding: 0 0 0 1.1rem; color: var(--muted); font-size: 0.95rem; }
+    .tile-more li { margin: 0 0 0.55rem; }
+    .tile-more li strong { color: var(--ink); font-weight: 600; }
+    .tile-more a { color: var(--yellow); }
     .tile-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem; margin: 0 0 0.95rem; }
     .tile-links a { color: var(--yellow); font-size: 0.92rem; }
     .tile-more .episode { margin: 0 0 0.95rem; }
@@ -377,15 +381,16 @@ sitemap: true
         <div class="whoami-card" id="whoami-card">
           <img class="portrait" src="/images/profile.png" alt="Yue Fang">
           <div>
-            <p class="who">Graduate student at Southeast University. Physical AI for cars and robots.</p>
-            <p class="zh">东南大学研究生。自动驾驶和机器人，都是具身智能。</p>
+            <p class="who">M.S. student in Cyber Science at Southeast University, Trustworthy AI Security group. Data algorithms for driving and robots.</p>
+            <p class="zh">东南大学网络空间安全学院硕士，可信人工智能安全课题组。</p>
           </div>
           <nav class="contact" aria-label="Contact">
-            <a class="mail" href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a>
+            <a class="mail" href="mailto:1206137707@qq.com">1206137707@qq.com</a>
+            <a href="tel:+8618938813098">18938813098</a>
             <a href="https://github.com/YUEFANG0211">GitHub</a>
             <a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Scholar</a>
             <a href="https://orcid.org/0009-0007-4469-789X">ORCID</a>
-            <a href="/assets/YueFang_CV.pdf">CV</a>
+            <a href="/assets/%E6%96%B9%E6%82%A6-%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A6.pdf">CV</a>
           </nav>
         </div>
       </div>
@@ -412,7 +417,7 @@ sitemap: true
       <ul class="orgs">
             <li>
               <img src="/images/seed.png" alt="ByteDance Seed">
-              <span><strong>ByteDance · Seed Model · Robotics</strong><small>Now · robotics data algorithm</small></span>
+              <span><strong>ByteDance · Seed Model · Robotics</strong><small>2026.09–11 · data algorithms</small></span>
             </li>
             <li>
               <img src="/images/coowa.png" alt="COOWA">
@@ -480,68 +485,20 @@ sitemap: true
                 <img src="/images/meta.png" alt="A street scene read by a stereo perception system, with boxes on cars, riders, and pedestrians.">
               </span>
               <span class="tile-copy">
-                <span class="tile-kicker">Tsinghua · 2024</span>
-                <strong>One street</strong>
-                <span class="tile-brief">Cars, riders, pedestrians: a scene a body has to act in.</span>
-                <span class="zh">同一条街，是身体要应对的一个场景。</span>
+                <span class="tile-kicker">Tsinghua · Beijing · 2024.05–11</span>
+                <strong>Incremental perception</strong>
+                <span class="tile-brief">Object detection in unknown driving scenes, without catastrophic forgetting.</span>
+                <span class="zh">未知场景下的目标检测，并避免灾难性遗忘。</span>
               </span>
               <span class="tile-cue">Details</span>
             </button>
             <div class="tile-more">
               <div class="tile-more-inner">
-                <p>From May to November 2024, in Wang Hong’s group at the School of Vehicle and Mobility. The picture is a stereo perception system reading one street the body will have to drive.</p>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
-              <span class="tile-copy">
-                <span class="tile-kicker">Incremental learning</span>
-                <strong>New in, known road stays</strong>
-                <span class="tile-brief">The detector takes a new target and keeps the road it already knew.</span>
-                <span class="zh">新目标要能进来，认得的路还得留着。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Visual perception for autonomous driving. Incremental learning is how a body notices what it has not met, without giving up the road it already drives.</p>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
-              <span class="tile-copy">
-                <span class="tile-kicker">Same months</span>
-                <strong>A camera that moves</strong>
-                <span class="tile-brief">A simulated robot, driven by SLAM, put the camera on a body.</span>
-                <span class="zh">仿真机器人把相机装在会动的身体上。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>The same half year made the point literal. Perception was no longer a picture on a desk. The camera was attached to something that moves.</p>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
-              <span class="tile-copy">
-                <span class="tile-kicker">Invention patent · 2025</span>
-                <strong>The method, on the record</strong>
-                <span class="tile-brief">Target detection with an incremental-learning perception model.</span>
-                <span class="zh">基于增量学习感知模型的目标检测方法及装置。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Filed from that perception work.</p>
-                <p class="tile-links"><a href="https://pss-system.cponline.cnipa.gov.cn/retrieveList?prevPageTit=changgui" target="_blank" rel="noopener noreferrer">Patent record · CN202411715425</a></p>
+                <p>Joint internship on visual perception for autonomous driving, at the Institute of Intelligent Mobility, School of Vehicle and Mobility, Tsinghua.</p>
+                <ul>
+                  <li><strong>Incremental learning.</strong> An incremental-learning perception model for object detection: new scenes can come in, and detection of what was already learned does not collapse.</li>
+                  <li><strong>Patent.</strong> 一种基于增量式学习的感知模型的目标检测方法及装置。 <a href="https://pss-system.cponline.cnipa.gov.cn/retrieveList?prevPageTit=changgui" target="_blank" rel="noopener noreferrer">CN202411715425</a></li>
+                </ul>
               </div>
             </div>
           </article>
@@ -560,37 +517,20 @@ sitemap: true
         <div class="tiles">
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
-              <span class="tile-copy">
-                <span class="tile-kicker">The failure</span>
-                <strong>A lighthouse, called a farm</strong>
-                <span class="tile-brief">A vision-language model can be wrong in a perfectly calm sentence.</span>
-                <span class="zh">一句很平静的话，也可以完全看错。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>On a car or a robot, that sentence becomes a reason to brake, or to grasp. What it says has to be what it saw.</p>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
               <span class="tile-media contain">
-                <img src="/images/总框架.png" alt="Sarah diagram: a seagull by a lighthouse is captioned as a farm, then the claim is located, purified, and marked hallucinated.">
+                <img src="/images/总框架.png" alt="Diagram of detecting and scoring hallucination in a vision-language model’s description of a scene.">
               </span>
               <span class="tile-copy">
-                <span class="tile-kicker">First author · IMAVIS 2026</span>
-                <strong>Sarah</strong>
-                <span class="tile-brief">Locate the claim, purify it, then decide whether the sentence saw the picture.</span>
-                <span class="zh">先定位主张，再判断这句话有没有看见图。</span>
+                <span class="tile-kicker">First author · IMAVIS · CAS Q2</span>
+                <strong>Measure the hallucination</strong>
+                <span class="tile-brief">Spatial perception and attributes, scored with no reference answer.</span>
+                <span class="zh">空间感知和属性判断的幻觉。优秀毕业论文。</span>
               </span>
               <span class="tile-cue">Details</span>
             </button>
             <div class="tile-more">
               <div class="tile-more-inner">
-                <p>Sarah reads uncertainty from the distribution one generation already produced. A locator finds where the semantic claim sits. A purifier holds it apart from tokens that only sound related. It is my undergraduate thesis, and the code is public.</p>
+                <p>Sep 2024 to Jun 2025. For spatial and attribute hallucinations in complex scenes, the work reads the model’s language along and across the sentence, and proposes a zero-reference black-box evaluation from uncertainty, so confidence can be measured in open scenes.</p>
                 <p class="tile-links">
                   <a href="https://github.com/YUEFANG0211/Sarah">Code</a>
                   <a href="/publication/sarah">Paper</a>
@@ -600,36 +540,39 @@ sitemap: true
           </article>
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
+              <span class="tile-media contain">
+                <img src="/images/EIMMAS.png" alt="Diagram of communication hallucination: bias spreads across agents over time, then a mask separates false information before the target agent answers.">
+              </span>
               <span class="tile-copy">
-                <span class="tile-kicker">China Electronics Cloud · 2024.12–2025.02</span>
-                <strong>Name the hallucination</strong>
-                <span class="tile-brief">A checker for biographies and chronicles: find it, score it, propose a correction.</span>
-                <span class="zh">找出幻觉，打分，再给出修改。</span>
+                <span class="tile-kicker">First author · KAIS · CCF-B, in review</span>
+                <strong>Errors that cascade</strong>
+                <span class="tile-brief">Explicit and implicit mistakes, amplified across agents.</span>
+                <span class="zh">显式和隐式错误，在协同里级联放大。</span>
               </span>
               <span class="tile-cue">Details</span>
             </button>
             <div class="tile-more">
               <div class="tile-more-inner">
-                <p>The same failure, inside a writing system. I built a structured checker on Qwen: name the hallucination, score it, and propose a correction.</p>
+                <p>Since Sep 2025. The paper models how information moves in space and time when agents cooperate. Reinforcement learning and dynamic masks build the communication network, so agents can separate false information and cooperate differently.</p>
               </div>
             </div>
           </article>
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
+              <span class="tile-media contain">
+                <img src="/images/ASCLLM.png" alt="Diagram of semantic camouflage, dynamic decoy nodes, and a barrier that keeps an attack out of the leader’s private context.">
+              </span>
               <span class="tile-copy">
-                <span class="tile-kicker">First author · AAAI, in review</span>
-                <strong>When a mistake becomes the plan</strong>
-                <span class="tile-brief">Social bias moving through a multi-agent conversation.</span>
-                <span class="zh">一个自信的错误，会变成大家的计划。</span>
+                <span class="tile-kicker">Fourth author · JSSOFTWARE · CCF-B, in review</span>
+                <strong>Semantic camouflage</strong>
+                <span class="tile-brief">Camouflage and decoy nodes for agents that are easy to attack.</span>
+                <span class="zh">语义伪装模块，加上动态诱饵节点。</span>
               </span>
               <span class="tile-cue">Details</span>
             </button>
             <div class="tile-more">
               <div class="tile-more-inner">
-                <p>At Southeast University, with Zhang Jing in the Trustworthy AI Security group. The paper follows bias through the explicit and implicit paths of a multi-agent conversation, and how to hold it down. When several agents share one plan for a body, one confident mistake becomes the plan.</p>
-                <p class="tile-links"><a href="/publications/">Writing</a></p>
+                <p>Oct 2025 to Oct 2026. Critical nodes in a multi-agent system are easy to attack. The work designs a semantic camouflage module and dynamic decoy nodes as a defense that can scale with the collaboration.</p>
               </div>
             </div>
           </article>
@@ -648,78 +591,72 @@ sitemap: true
         <div class="tiles">
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
+              <span class="tile-media contain">
+                <img src="/images/nio-driving.svg" alt="Diagram of reinforcement learning versus supervised finetuning, long-tail and chain-of-thought driving data, and VLA pre-research on RT and A0.">
+              </span>
               <span class="tile-copy">
-                <span class="tile-kicker">NIO · 2025.02–06</span>
-                <strong>Driving experience</strong>
-                <span class="tile-brief">Reinforcement learning and self-play, for lights, road furniture, and planning.</span>
-                <span class="zh">用强化学习构造交通灯、路侧和规划的数据。</span>
+                <span class="tile-kicker">NIO · Beijing · 2025.02–06</span>
+                <strong>Driving data algorithms</strong>
+                <span class="tile-brief">Reinforcement learning against supervised finetuning, then the data those models still need.</span>
+                <span class="zh">强化学习相对 SFT 的优势，以及训练还缺的数据。</span>
               </span>
               <span class="tile-cue">Details</span>
             </button>
             <div class="tile-more">
               <div class="tile-more-inner">
-                <p>Vehicle-end mining, in the autonomous-driving data team. Feedback from the environment shaped the data. In the same months I joined the VLA pre-research, testing whether RT-style and A0-style models could drive on that experience.</p>
+                <p>Data-algorithm intern in the autonomous-driving research data team.</p>
+                <ul>
+                  <li><strong>Reinforcement learning.</strong> Compared with supervised finetuning on traffic-light and traffic-facility detection, and on path planning.</li>
+                  <li><strong>Data construction.</strong> Driving data for training: long-tail scenes, chain-of-thought reasoning, and data expanded along several dimensions.</li>
+                  <li><strong>VLA pre-research.</strong> Tested whether RT-series and A0-series models can handle driving.</li>
+                </ul>
               </div>
             </div>
           </article>
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
+              <span class="tile-media contain">
+                <img src="/images/coowa-harness.svg" alt="Diagram of a closed-loop data harness that filters driving behavior and reaches 80 percent accuracy, beside a V-JEPA2+FM world model.">
+              </span>
               <span class="tile-copy">
-                <span class="tile-kicker">COOWA · 2026.04–06</span>
+                <span class="tile-kicker">COOWA · Shanghai · 2026.04–06</span>
                 <strong>Data harness</strong>
-                <span class="tile-brief">Watch the training mix, and move it.</span>
-                <span class="zh">看着训练分布，并把它调到该在的位置。</span>
+                <span class="tile-brief">Filter the training mix until accuracy reaches 80%.</span>
+                <span class="zh">闭环筛选和配比，模型准确率到 80%。</span>
               </span>
               <span class="tile-cue">Details</span>
             </button>
             <div class="tile-more">
               <div class="tile-more-inner">
-                <p>A data harness for end-to-end driving. It tracked which behaviors were too rare, which samples were too easy, and what ratio the model still needed. Beside it, I explored a world model for predicting driving behavior and for generating 3D driving data in simulation.</p>
+                <p>Data-algorithm intern in the autonomous-driving algorithm team.</p>
+                <ul>
+                  <li><strong>Data harness.</strong> A closed loop for driving-behavior data: dynamic filtering and an optimal mix, lifting model accuracy to 80%.</li>
+                  <li><strong>World-model pre-research.</strong> Whether a V-JEPA2+FM architecture can predict driving behavior.</li>
+                </ul>
               </div>
             </div>
           </article>
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media photo">
-                <img src="/images/hero-robots.jpg" alt="Five robots standing in a row in a lab.">
+              <span class="tile-media contain">
+                <img src="/images/seed-robot-data.svg" alt="Diagram of four-stage robot data labels, physical VLM supervision for space, dynamics and intention, and a data platform for RUA and VLA.">
               </span>
               <span class="tile-copy">
-                <span class="tile-kicker">ByteDance Seed · now</span>
+                <span class="tile-kicker">ByteDance Seed · Beijing · 2026.09–11</span>
                 <strong>Robot data</strong>
-                <span class="tile-brief">A drive is a path through traffic. A robot episode is a task a body has to finish.</span>
-                <span class="zh">一段机器人数据，是身体要完成的一次任务。</span>
+                <span class="tile-brief">Label operators, physical-VLM supervision, and the data platform.</span>
+                <span class="zh">标签算子、物理 VLM 监督，以及数据平台。</span>
               </span>
               <span class="tile-cue">Details</span>
             </button>
             <div class="tile-more">
               <div class="tile-more-inner">
-                <p>I work on embodied robot data. The set has to say what the body intended, include the miss, and keep the skills varied enough to learn from.</p>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media" aria-hidden="true"></span>
-              <span class="tile-copy">
-                <span class="tile-kicker">What the set must keep</span>
-                <strong>Look, reach, close, place, recover</strong>
-                <span class="tile-brief">Include the miss. Keep the skills varied enough to learn from.</span>
-                <span class="zh">失败的那一下也要留下。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <ol class="episode" aria-label="An episode">
-                  <li>Look <span class="zh">看</span></li>
-                  <li>Reach <span class="zh">伸手</span></li>
-                  <li>Close <span class="zh">合拢</span></li>
-                  <li>Place <span class="zh">放下</span></li>
-                  <li class="miss">Recover <span class="zh">再试</span></li>
-                </ol>
-                <p>Recover is part of the memory. A car and a robot ask for the same decision: which experience is worth keeping.</p>
+                <p>Data-algorithm intern in Seed Model, Robotics.</p>
+                <ul>
+                  <li><strong>Diverse data generation.</strong> Four-stage label operators slice long-horizon interaction and produce more than ten robot-data fields, including skills and object attributes.</li>
+                  <li><strong>Physical VLM data.</strong> Supervision for physical space, dynamics estimation, and local intention, so the model learns spatial perception and action decisions.</li>
+                  <li><strong>Data infrastructure.</strong> Platform operators for RUA and VLA: multi-source heterogeneous data into the lake, then processing and packaging.</li>
+                </ul>
               </div>
             </div>
           </article>
@@ -737,73 +674,45 @@ sitemap: true
     <section class="record wrap" id="record">
       <div class="facts">
         <div>
-          <h2>Path</h2>
-          <ul>
-            <li>
-              <strong>ByteDance · embodied robot data</strong>
-              <span class="sub">Now · 字节跳动 · 具身数据</span>
-            </li>
-            <li>
-              <strong>COOWA · data harness</strong>
-              <span class="sub">2026.04 – 2026.06 · 酷哇科技 · 驾驶数据分布</span>
-            </li>
-            <li>
-              <strong>NIO · driving data algorithms</strong>
-              <span class="sub">2025.02 – 2025.06 · 蔚来 · 车端挖掘</span>
-            </li>
-            <li>
-              <strong>China Electronics Cloud</strong>
-              <span class="sub">2024.12 – 2025.02 · 幻觉审核</span>
-            </li>
-            <li>
-              <strong>Tsinghua · incremental perception</strong>
-              <span class="sub">2024.05 – 2024.11 · 王红老师组</span>
-            </li>
-          </ul>
-        </div>
-        <div>
           <h2>School</h2>
           <ul>
             <li>
               <strong>Southeast University</strong>
-              <span class="sub">Cyber Science · M.S. · Trustworthy AI Security</span>
-              <span class="sub">Southeast University (东南大学)· AI Security · 2025.09 – 2028.06</span>
+              <span class="sub">Cyber Science · M.S. · Trustworthy AI Security · 2025.09 – 2028.06</span>
+              <span class="sub">规格化 GPA 82.7（前 8%）· 二等学习优秀奖学金</span>
+            </li>
+            <li>
+              <strong>Oriel College, Oxford</strong>
+              <span class="sub">Summer exchange · 2026.07 – 2026.08 · grade A+</span>
+              <span class="sub">AI algorithms, symbolic AI, AI safety</span>
             </li>
             <li>
               <strong>Beijing Jiaotong University</strong>
-              <span class="sub">Information Engineering · B.Eng.</span>
-              <span class="sub">Beijing Jiaotong University (北京交通大学) · Information Engineering · 2021.09 – 2025.06</span>
+              <span class="sub">Information Engineering · B.Eng. · 2021.09 – 2025.06</span>
+              <span class="sub">GPA 89.0（前 8%）· 二等学习优秀奖学金 · 校三好学生 · 校优秀学生干部 · 校优秀团干 · 二等社会工作奖学金</span>
+            </li>
+            <li>
+              <strong>Campus</strong>
+              <span class="sub">东南大学艺术团舞蹈团 · 2025.09 至今 · 跨年演出、毕业专场</span>
+              <span class="sub">北京交通大学合唱团声部长 · 2021.09 – 2024.08 · 一类一等文艺活动优秀奖学金 · 大艺展银奖</span>
+              <span class="sub">BAS 跨国支教 · 2023.01 – 2023.02 · 优秀个人 · 国际志愿者证书</span>
+            </li>
+            <li>
+              <strong>Languages and tools</strong>
+              <span class="sub">CET-6 596 · IELTS 7 · 广东潮州</span>
+              <span class="sub">Python · Linux · Harness · Codex, Claude, Cursor</span>
             </li>
           </ul>
         </div>
         <div>
-          <h2>Writing</h2>
-          <ul>
-            <li>
-              <strong>Bias in multi-agent communication</strong>
-              <span class="sub">First author · AAAI, in review</span>
-              <span class="sub">多智能体通信中的偏见幻觉</span>
-            </li>
-            <li>
-              <a href="https://github.com/YUEFANG0211/Sarah"><strong>Sarah</strong></a>
-              <span class="sub">First author · IMAVIS 2026</span>
-            </li>
-            <li>
-              <strong>Semantic camouflage for agents</strong>
-              <span class="sub">Fourth author · ACSAC, in review</span>
-            </li>
-            <li>
-              <strong>Incremental perception patent</strong>
-              <span class="sub">CN202411715425</span>
-            </li>
-          </ul>
           <h2>Links</h2>
           <ul>
-            <li><a href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a></li>
+            <li><a href="mailto:1206137707@qq.com">1206137707@qq.com</a></li>
+            <li><a href="tel:+8618938813098">18938813098</a></li>
             <li><a href="https://github.com/YUEFANG0211">GitHub</a></li>
             <li><a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Google Scholar</a></li>
             <li><a href="https://orcid.org/0009-0007-4469-789X">ORCID</a></li>
-            <li><a href="/assets/YueFang_CV.pdf">CV</a></li>
+            <li><a href="/assets/%E6%96%B9%E6%82%A6-%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A6.pdf">CV</a></li>
             <li><a href="/publications/">Publications</a></li>
             <li><a href="/about/">Plain record</a></li>
           </ul>
@@ -814,7 +723,7 @@ sitemap: true
 
   <footer class="wrap">
     <span>© 2026 Yue Fang · 方悦</span>
-    <a href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a>
+    <a href="mailto:1206137707@qq.com">1206137707@qq.com</a>
   </footer>
 
   <script>

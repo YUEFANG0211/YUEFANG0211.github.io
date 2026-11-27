@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">COOWA data harness</title>
+  <desc id="desc">A closed loop that filters driving-behavior data and sets the mix until accuracy reaches 80 percent, plus a V-JEPA2+FM world model for behavior prediction.</desc>
+  <rect width="1600" height="1000" fill="#f7f4ee"/>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <rect x="40" y="40" width="980" height="920" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
+    <text x="80" y="100" fill="#6d4aff" font-size="30" font-weight="700">Data harness</text>
+    <text x="80" y="142" fill="#5e564c" font-size="20">驾驶行为数据的闭环筛选与配比</text>
+    <rect x="120" y="220" width="250" height="140" rx="16" fill="#120f1c"/>
+    <text x="245" y="280" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">Behaviors</text>
+    <text x="245" y="318" text-anchor="middle" fill="#f5c518" font-size="18">驾驶行为样本</text>
+    <path d="M370 290 H470" stroke="#6d4aff" stroke-width="4" marker-end="url(#arr)"/>
+    <rect x="480" y="220" width="250" height="140" rx="16" fill="#f6f3ff" stroke="#6d4aff" stroke-width="2"/>
+    <text x="605" y="280" text-anchor="middle" fill="#1c1730" font-size="24" font-weight="700">Filter</text>
+    <text x="605" y="318" text-anchor="middle" fill="#5e564c" font-size="18">动态筛选</text>
+    <path d="M730 290 H830" stroke="#6d4aff" stroke-width="4" marker-end="url(#arr)"/>
+    <rect x="840" y="200" width="140" height="180" rx="70" fill="#fff8dc" stroke="#f5c518" stroke-width="4"/>
+    <text x="910" y="278" text-anchor="middle" fill="#1c1730" font-size="22" font-weight="700">Mix</text>
+    <text x="910" y="312" text-anchor="middle" fill="#5e564c" font-size="16">最优配比</text>
+    <path d="M910 390 V470" stroke="#6d4aff" stroke-width="4" marker-end="url(#arr)"/>
+    <rect x="300" y="490" width="520" height="160" rx="16" fill="#2a1466"/>
+    <text x="560" y="555" text-anchor="middle" fill="#fff" font-size="28" font-weight="700">Model</text>
+    <text x="560" y="600" text-anchor="middle" fill="#f5c518" font-size="22">准确率 80%</text>
+    <path d="M300 570 H160 V290" fill="none" stroke="#f5c518" stroke-width="4" marker-end="url(#arrGold)"/>
+    <text x="180" y="450" fill="#1c1730" font-size="18">闭环</text>
+    <text x="80" y="760" fill="#5e564c" font-size="22">筛掉不该进训练集的样本，把比例调到模型还需要的位置。</text>
+    <rect x="1040" y="40" width="520" height="920" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
+    <text x="1080" y="100" fill="#6d4aff" font-size="30" font-weight="700">World model</text>
+    <text x="1080" y="142" fill="#5e564c" font-size="20">V-JEPA2+FM 预测驾驶行为</text>
+    <rect x="1100" y="220" width="120" height="90" rx="10" fill="#120f1c"/>
+    <rect x="1240" y="220" width="120" height="90" rx="10" fill="#2a1466"/>
+    <rect x="1380" y="220" width="120" height="90" rx="10" fill="#6d4aff"/>
+    <text x="1160" y="274" text-anchor="middle" fill="#fff" font-size="18">t</text>
+    <text x="1300" y="274" text-anchor="middle" fill="#fff" font-size="18">t+1</text>
+    <text x="1440" y="274" text-anchor="middle" fill="#fff" font-size="18">t+2</text>
+    <text x="1300" y="360" text-anchor="middle" fill="#5e564c" font-size="18">已发生的驾驶行为</text>
+    <rect x="1120" y="430" width="360" height="120" rx="14" fill="#f6f3ff" stroke="#6d4aff" stroke-width="2"/>
+    <text x="1300" y="500" text-anchor="middle" fill="#1c1730" font-size="28" font-weight="700">V-JEPA2+FM</text>
+    <path d="M1300 560 V640" stroke="#6d4aff" stroke-width="4" marker-end="url(#arr)"/>
+    <rect x="1120" y="660" width="360" height="160" rx="14" fill="#fff8dc" stroke="#f5c518" stroke-width="3"/>
+    <text x="1300" y="730" text-anchor="middle" fill="#1c1730" font-size="26" font-weight="700">Next behavior</text>
+    <text x="1300" y="772" text-anchor="middle" fill="#5e564c" font-size="20">预测下一步怎么开</text>
+  </g>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#6d4aff"/>
+    </marker>
+    <marker id="arrGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#f5c518"/>
+    </marker>
+  </defs>
+</svg>

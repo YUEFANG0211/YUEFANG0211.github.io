@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Seed robot data</title>
+  <desc id="desc">Four-stage label operators for long-horizon robot interaction, physical VLM supervision for space, dynamics and intention, and a data platform for RUA and VLA.</desc>
+  <rect width="1600" height="1000" fill="#f7f4ee"/>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <rect x="40" y="40" width="1520" height="280" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
+    <text x="70" y="92" fill="#6d4aff" font-size="28" font-weight="700">Four-stage label operators</text>
+    <text x="70" y="128" fill="#5e564c" font-size="18">长程交互切片 · 技能与物品属性等十余类字段</text>
+    <g>
+      <rect x="70" y="170" width="280" height="110" rx="12" fill="#2a1466"/>
+      <text x="210" y="220" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">1 Slice</text>
+      <text x="210" y="252" text-anchor="middle" fill="#f5c518" font-size="16">长程切片</text>
+      <rect x="390" y="170" width="280" height="110" rx="12" fill="#3a1d88"/>
+      <text x="530" y="220" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">2 Skill</text>
+      <text x="530" y="252" text-anchor="middle" fill="#f5c518" font-size="16">技能</text>
+      <rect x="710" y="170" width="280" height="110" rx="12" fill="#5530b0"/>
+      <text x="850" y="220" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">3 Object</text>
+      <text x="850" y="252" text-anchor="middle" fill="#f5c518" font-size="16">物品属性</text>
+      <rect x="1030" y="170" width="490" height="110" rx="12" fill="#fff8dc" stroke="#f5c518" stroke-width="3"/>
+      <text x="1275" y="220" text-anchor="middle" fill="#1c1730" font-size="24" font-weight="700">4 Fields × 10+</text>
+      <text x="1275" y="252" text-anchor="middle" fill="#5e564c" font-size="16">十余类机器人数据字段</text>
+    </g>
+    <rect x="40" y="350" width="740" height="610" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
+    <text x="70" y="410" fill="#6d4aff" font-size="28" font-weight="700">Physical VLM</text>
+    <text x="70" y="450" fill="#5e564c" font-size="18">空间、动力学、局部意图</text>
+    <rect x="80" y="500" width="300" height="400" rx="16" fill="#120f1c"/>
+    <rect x="130" y="620" width="200" height="16" rx="8" fill="#6d4aff"/>
+    <circle cx="180" cy="700" r="28" fill="#f5c518"/>
+    <rect x="230" y="676" width="90" height="48" rx="8" fill="#fff"/>
+    <text x="230" y="580" fill="#b9a6ff" font-size="18">robot scene</text>
+    <g>
+      <rect x="410" y="520" width="330" height="100" rx="12" fill="#f6f3ff" stroke="#6d4aff"/>
+      <text x="575" y="566" text-anchor="middle" fill="#1c1730" font-size="24" font-weight="700">Space</text>
+      <text x="575" y="596" text-anchor="middle" fill="#5e564c" font-size="16">物理空间</text>
+      <rect x="410" y="640" width="330" height="100" rx="12" fill="#f6f3ff" stroke="#6d4aff"/>
+      <text x="575" y="686" text-anchor="middle" fill="#1c1730" font-size="24" font-weight="700">Dynamics</text>
+      <text x="575" y="716" text-anchor="middle" fill="#5e564c" font-size="16">动力学估算</text>
+      <rect x="410" y="760" width="330" height="140" rx="12" fill="#fff8dc" stroke="#f5c518" stroke-width="3"/>
+      <text x="575" y="820" text-anchor="middle" fill="#1c1730" font-size="24" font-weight="700">Intention</text>
+      <text x="575" y="852" text-anchor="middle" fill="#5e564c" font-size="16">局部意图 · 行为决策</text>
+    </g>
+    <rect x="810" y="350" width="750" height="610" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
+    <text x="840" y="410" fill="#6d4aff" font-size="28" font-weight="700">Data platform</text>
+    <text x="840" y="450" fill="#5e564c" font-size="18">多源异构数据 · RUA 与 VLA</text>
+    <rect x="850" y="510" width="150" height="80" rx="12" fill="#2a1466"/>
+    <rect x="1020" y="510" width="150" height="80" rx="12" fill="#2a1466"/>
+    <rect x="1190" y="510" width="150" height="80" rx="12" fill="#2a1466"/>
+    <text x="925" y="558" text-anchor="middle" fill="#fff" font-size="18">Source</text>
+    <text x="1095" y="558" text-anchor="middle" fill="#fff" font-size="18">Source</text>
+    <text x="1265" y="558" text-anchor="middle" fill="#fff" font-size="18">Source</text>
+    <path d="M1095 600 V650" stroke="#6d4aff" stroke-width="4" marker-end="url(#arr2)"/>
+    <rect x="900" y="660" width="390" height="80" rx="12" fill="#6d4aff"/>
+    <text x="1095" y="708" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">Lake · Process · Pack</text>
+    <path d="M1095 750 V790" stroke="#f5c518" stroke-width="4"/>
+    <rect x="860" y="800" width="200" height="100" rx="12" fill="#fff8dc" stroke="#f5c518" stroke-width="3"/>
+    <text x="960" y="858" text-anchor="middle" fill="#1c1730" font-size="28" font-weight="700">RUA</text>
+    <rect x="1120" y="800" width="200" height="100" rx="12" fill="#fff8dc" stroke="#f5c518" stroke-width="3"/>
+    <text x="1220" y="858" text-anchor="middle" fill="#1c1730" font-size="28" font-weight="700">VLA</text>
+  </g>
+  <defs>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#6d4aff"/>
+    </marker>
+  </defs>
+</svg>
