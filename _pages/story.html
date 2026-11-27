@@ -9,13 +9,13 @@ sitemap: true
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yue Fang — Data for driving and robots</title>
-  <meta name="description" content="Yue Fang is a master’s student at Southeast University, working on driving and robot data, VLM hallucination, and trustworthy multi-agent systems.">
+  <title>Yue Fang — Data flywheel and model reliability for Physical AI</title>
+  <meta name="description" content="Yue Fang builds the data flywheel and model reliability for Physical AI, across autonomous driving and robotics.">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://yuefang0211.github.io/">
   <link rel="icon" href="/images/favicon.svg">
-  <meta property="og:title" content="Yue Fang — Data for driving and robots">
-  <meta property="og:description" content="Driving and robot data, VLM hallucination, and trustworthy multi-agent systems.">
+  <meta property="og:title" content="Yue Fang — Data flywheel and model reliability for Physical AI">
+  <meta property="og:description" content="Data generation, curation, hallucination detection, and multi-agent communication for autonomous driving and robotics.">
   <meta property="og:image" content="https://yuefang0211.github.io/images/profile.png">
   <meta property="og:url" content="https://yuefang0211.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -253,16 +253,21 @@ sitemap: true
     .tile-media.contain img { object-fit: contain; }
     .tile-copy {
       display: flex; flex-direction: column; gap: 0.28rem;
-      padding: 0.9rem 1rem 0.2rem;
+      padding: 0.9rem 1rem 1rem;
     }
     .tile-kicker {
       color: var(--yellow); font-size: 0.72rem;
       letter-spacing: 0.14em; text-transform: uppercase;
     }
+    .tile-copy ul { margin: 0.55rem 0 0.15rem; padding: 0 0 0 1.05rem; color: var(--ink); font-size: 0.95rem; }
+    .tile-copy li { margin: 0 0 0.45rem; }
+    .tile-copy li strong { display: inline; color: var(--yellow); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; }
     .tile-copy strong {
       font-size: 1.18rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25;
     }
-    .tile-brief { font-size: 0.98rem; line-height: 1.45; }
+    .tile-brief { font-size: 0.92rem; line-height: 1.45; color: var(--muted); }
+    .tile-copy p { margin: 0.45rem 0 0; font-size: 0.95rem; line-height: 1.6; }
+    .tile > .tile-copy { padding-top: 0; }
     .tile-copy .zh { margin: 0; font-size: 0.82rem; }
     .tile-cue {
       padding: 0.45rem 1rem 0.85rem; color: var(--purple-soft);
@@ -381,23 +386,24 @@ sitemap: true
         <div class="whoami-card" id="whoami-card">
           <img class="portrait" src="/images/profile.png" alt="Yue Fang">
           <div>
-            <p class="who">M.S. student in Cyber Science at Southeast University, Trustworthy AI Security group. Data algorithms for driving and robots.</p>
-            <p class="zh">东南大学网络空间安全学院硕士，可信人工智能安全课题组。</p>
+            <p class="who">Yue Fang(方悦), M.S. student at Southeast University (东南大学), majoring in data algorithms and training paradigms for Physical AI.</p>
+            <!-- <p class="zh">东南大学硕士。具身智能的数据飞轮与模型可靠性。</p> -->
           </div>
           <nav class="contact" aria-label="Contact">
             <a class="mail" href="mailto:1206137707@qq.com">1206137707@qq.com</a>
+            <a class="mail" href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a>
             <a href="tel:+8618938813098">18938813098</a>
             <a href="https://github.com/YUEFANG0211">GitHub</a>
-            <a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Scholar</a>
-            <a href="https://orcid.org/0009-0007-4469-789X">ORCID</a>
+            <a href="https://scholar.google.com/citations?user=eS4uC4IAAAAJ&amp;hl=zh-CN">Scholar</a>
+            <a href="https://www.linkedin.com/in/yue-fang-73315344a/">LinkedIn</a>
             <a href="/assets/%E6%96%B9%E6%82%A6-%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A6.pdf">CV</a>
           </nav>
         </div>
       </div>
       <nav class="nav-links" aria-label="Sections">
-        <a href="#frame" data-spy>Frame</a>
-        <a href="#sentence" data-spy>Sentence</a>
-        <a href="#set" data-spy>Set</a>
+        <a href="#engine" data-spy>Data</a>
+        <a href="#perception" data-spy>Perception</a>
+        <a href="#agents" data-spy>Agents</a>
         <a href="#record" data-spy>Record</a>
       </nav>
     </div>
@@ -406,9 +412,9 @@ sitemap: true
   <main id="top">
     <section class="hero">
       <div class="hero-lead">
-        <h1>Before embodied AI acts,<br>what data should we <em>create</em>,<br>and how should it <em>learn</em>?</h1>
-        <p class="zh">探索具身智能数据的高效生成与学习范式。</p><br>
-        <p class="dek">I am Yue Fang (方悦), focusing on algorithms for generating diverse, high-quality embodied AI data to unlock the potential of Physical AI.</p><br>
+        <h1>Before embodied AI acts,<br>what data should be <em>created</em>,<br>and how should it <em>learn</em>?</h1>
+        <p class="zh">探索高质高效的具身智能数据算法，以及强化学习相对 SFT 的训练范式。</p><br>
+        <p class="dek">I am Yue Fang (方悦). I work on data algorithms for robotics and autonomous driving, and on training paradigms that compare reinforcement learning with SFT.</p><br>
       </div>
     </section>
 
@@ -440,225 +446,172 @@ sitemap: true
               <span><strong>BJTU</strong><small>2021–2025 · Bachelor's degree</small></span>
             </li>
           </ul>
-      <p class="spine">A frame, an episode, a scene.</p>
-      <ol class="beats">
+        <ol class="beats">
         <li>
-          <a href="#frame">
+          <a href="#engine">
             <span class="n">01</span>
-            <strong>The frame</strong>
-            <span>What information is hidden in a frame?</span>
-            <span class="zh">一帧数据蕴含了多少信息？</span>
+            <strong>Data</strong>
+            <span>Generate data, and compare reinforcement learning with SFT.</span>
+            <span class="zh">造数、配比，并对比强化学习与 SFT。</span>
           </a>
         </li>
         <li>
-          <a href="#sentence">
+          <a href="#perception">
             <span class="n">02</span>
-            <strong>The sentence</strong>
-            <span>What new magic will time bring?</span>
-            <span class="zh">时间维度的引入会带来什么新的魔法？</span>
+            <strong>Perception</strong>
+            <span>Measure hallucination, and keep learning.</span>
+            <span class="zh">测得出幻觉，也学得进新场景。</span>
           </a>
         </li>
         <li>
-          <a href="#set">
+          <a href="#agents">
             <span class="n">03</span>
-            <strong>The set</strong>
-            <span>Different data needs for different embodied AI scenarios.</span>
-            <span class="zh">不同具身智能场景下的数据需求。</span>
+            <strong>Multi-agent</strong>
+            <span>EIM-MAS trains the communication network with reinforcement learning.</span>
+            <span class="zh">EIM-MAS 用强化学习训练通信网络。</span>
           </a>
         </li>
       </ol>
       </div>
     </section>
 
-    <article class="chapter" id="frame">
+    <article class="chapter" id="engine">
       <div class="wrap chapter-grid">
         <header class="chapter-mark">
           <span class="num">01</span>
-          <h2>The frame</h2>
-          <p class="mark-line">Let the body learn what is new.</p>
-          <p class="zh">新的要能进来，旧的还得留着。</p>
+          <h2>The data engine</h2>
+          <p class="mark-line">Generating physical data, and testing reinforcement learning against SFT.</p>
+          <p class="zh">从真实物理世界提取经验。驾驶任务上，对比强化学习与 SFT。</p>
         </header>
         <div class="tiles">
+          <article class="tile">
+            <button class="tile-hit" type="button" aria-expanded="false">
+              <span class="tile-media contain">
+                <img src="/images/bytedance.png" alt="Diagram of four-stage robot skill labels, physical-space and intention supervision, and a data lake for heterogeneous robot data.">
+              </span>
+              <span class="tile-copy">
+                <span class="tile-kicker">字节跳动 · 北京 · Seed Model · Robotics · 2026.09–11</span>
+                <strong>数据算法实习生</strong>
+                <span class="tile-brief">Diversity data · Physical VLM · Data infra</span>
+                <ul>
+                  <li><strong>Diversity data.</strong> 设计四阶段标签算子，实现长程交互数据切片，产出技能、物品属性等 10 余类机器人数据字段。</li>
+                  <li><strong>Physical VLM.</strong> 为 VLM 提供物理空间与动力学估算、局部意图理解等监督信号，培养模型空间感知与行为决策能力。</li>
+                  <li><strong>Data infra.</strong> 参与数据平台算子研发，面向 RUA、VLA 等场景提供多源异构数据入湖、处理与打包等服务。</li>
+                </ul>
+              </span>
+            </button>
+          </article>
+          <article class="tile">
+            <button class="tile-hit" type="button" aria-expanded="false">
+              <span class="tile-media contain">
+                <img src="/images/coowa-harness.svg" alt="Diagram of a closed-loop driving-data harness and a V-JEPA2+FM world model.">
+              </span>
+              <span class="tile-copy">
+                <span class="tile-kicker">酷哇科技 · 上海 · 自动驾驶算法 · 2026.04–06</span>
+                <strong>数据算法实习生</strong>
+                <span class="tile-brief">Data harness · World model</span>
+                <ul>
+                  <li><strong>Data harness.</strong> 构建面向驾驶行为的闭环训练数据优化链路，实现训练数据动态筛选与最优配比，提升模型准确率至 80%。</li>
+                  <li><strong>World model.</strong> 探索使用 V-JEPA2+FM 架构实现驾驶行为预测的可行性。</li>
+                </ul>
+              </span>
+            </button>
+          </article>
+          <article class="tile">
+            <button class="tile-hit" type="button" aria-expanded="false">
+              <span class="tile-media contain">
+                <img src="/images/nio-driving.svg" alt="Diagram comparing reinforcement learning with supervised finetuning, and testing RT and pi-zero VLA models on driving data.">
+              </span>
+              <span class="tile-copy">
+                <span class="tile-kicker">蔚来 · 北京 · 自动驾驶研发数据算法 · 2025.02–06</span>
+                <strong>强化学习相较于 SFT</strong>
+                <span class="tile-brief">Reinforcement learning vs SFT · Data construction · VLA</span>
+                <ul>
+                  <li><strong>Reinforcement learning.</strong> 对比验证强化学习相较于 SFT 在红绿灯及交通设施检测、路径规划等驾驶任务中的效果优势。</li>
+                  <li><strong>Data construction.</strong> 围绕模型训练需求构建高质量驾驶数据，补充长尾场景数据、CoT 推理数据及多维度扩展数据。</li>
+                  <li><strong>VLA.</strong> 实验验证 RT 系列、A0 系列等在驾驶领域的能力。</li>
+                </ul>
+              </span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter band" id="perception">
+      <div class="wrap chapter-grid">
+        <header class="chapter-mark">
+          <span class="num">02</span>
+          <h2>Perception and alignment</h2>
+          <p class="mark-line">Ensuring model reliability in open scenarios.</p>
+          <p class="zh">降低模型幻觉，实现增量学习，避免灾难性遗忘。</p>
+        </header>
+        <div class="tiles">
+          <article class="tile">
+            <button class="tile-hit" type="button" aria-expanded="false">
+              <span class="tile-media contain">
+                <img src="/images/总框架.png" alt="Diagram of a zero-reference black-box evaluation that scores spatial and attribute hallucination from uncertainty.">
+              </span>
+              <span class="tile-copy">
+                <span class="tile-kicker">第一作者 · IMAVIS · 中科院二区 · 2024.09–2025.06</span>
+                <strong>多模态大语言模型幻觉的检测与量化评估</strong>
+                <span class="tile-brief">Hallucination detection · Excellent thesis</span>
+              </span>
+            </button>
+            <div class="tile-copy">
+              <p>针对 VLM 在复杂场景易产生的空间感知与属性判断等幻觉，对模型输出自然语言进行横纵双向语义处理，提出基于不确定性量化的零参考黑盒评估框架，在复杂开放场景下实现 VLM 输出置信度的精准量化。优秀毕业论文。</p>
+              <p class="tile-links">
+                <a href="https://github.com/YUEFANG0211/Sarah">Code</a>
+                <a href="/publication/sarah">Paper</a>
+              </p>
+            </div>
+          </article>
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
               <span class="tile-media contain">
                 <img src="/images/meta.png" alt="A street scene read by a stereo perception system, with boxes on cars, riders, and pedestrians.">
               </span>
               <span class="tile-copy">
-                <span class="tile-kicker">Tsinghua · Beijing · 2024.05–11</span>
-                <strong>Incremental perception</strong>
-                <span class="tile-brief">Object detection in unknown driving scenes, without catastrophic forgetting.</span>
-                <span class="zh">未知场景下的目标检测，并避免灾难性遗忘。</span>
+                <span class="tile-kicker">清华大学车辆与运载学院智能出行所 · 北京 · 2024.05–11</span>
+                <strong>增量式学习感知</strong>
+                <span class="tile-brief">Incremental perception · Patent</span>
               </span>
-              <span class="tile-cue">Details</span>
             </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Joint internship on visual perception for autonomous driving, at the Institute of Intelligent Mobility, School of Vehicle and Mobility, Tsinghua.</p>
-                <ul>
-                  <li><strong>Incremental learning.</strong> An incremental-learning perception model for object detection: new scenes can come in, and detection of what was already learned does not collapse.</li>
-                  <li><strong>Patent.</strong> 一种基于增量式学习的感知模型的目标检测方法及装置。 <a href="https://pss-system.cponline.cnipa.gov.cn/retrieveList?prevPageTit=changgui" target="_blank" rel="noopener noreferrer">CN202411715425</a></li>
-                </ul>
-              </div>
+            <div class="tile-copy">
+              <ul>
+                <li><strong>Incremental perception.</strong> 面向自驾在未知场景下的目标检测精度及灾难性遗忘问题，提供一种基于增量式学习的感知模型目标检测方法。</li>
+                <li><strong>Patent.</strong> 项目已转化为专利《一种基于增量式学习的感知模型的目标检测方法及装置》，申请号 <a href="https://pss-system.cponline.cnipa.gov.cn/retrieveList?prevPageTit=changgui" target="_blank" rel="noopener noreferrer">CN202411715425</a>。</li>
+              </ul>
             </div>
           </article>
         </div>
       </div>
     </article>
 
-    <article class="chapter band" id="sentence">
-      <div class="wrap chapter-grid">
-        <header class="chapter-mark">
-          <span class="num">02</span>
-          <h2>The sentence</h2>
-          <p class="mark-line">What it says has to be what it saw.</p>
-          <p class="zh">说出来的，得是它看见的。</p>
-        </header>
-        <div class="tiles">
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media contain">
-                <img src="/images/总框架.png" alt="Diagram of detecting and scoring hallucination in a vision-language model’s description of a scene.">
-              </span>
-              <span class="tile-copy">
-                <span class="tile-kicker">First author · IMAVIS · CAS Q2</span>
-                <strong>Measure the hallucination</strong>
-                <span class="tile-brief">Spatial perception and attributes, scored with no reference answer.</span>
-                <span class="zh">空间感知和属性判断的幻觉。优秀毕业论文。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Sep 2024 to Jun 2025. For spatial and attribute hallucinations in complex scenes, the work reads the model’s language along and across the sentence, and proposes a zero-reference black-box evaluation from uncertainty, so confidence can be measured in open scenes.</p>
-                <p class="tile-links">
-                  <a href="https://github.com/YUEFANG0211/Sarah">Code</a>
-                  <a href="/publication/sarah">Paper</a>
-                </p>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media contain">
-                <img src="/images/EIMMAS.png" alt="Diagram of communication hallucination: bias spreads across agents over time, then a mask separates false information before the target agent answers.">
-              </span>
-              <span class="tile-copy">
-                <span class="tile-kicker">First author · KAIS · CCF-B, in review</span>
-                <strong>Errors that cascade</strong>
-                <span class="tile-brief">Explicit and implicit mistakes, amplified across agents.</span>
-                <span class="zh">显式和隐式错误，在协同里级联放大。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Since Sep 2025. The paper models how information moves in space and time when agents cooperate. Reinforcement learning and dynamic masks build the communication network, so agents can separate false information and cooperate differently.</p>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media contain">
-                <img src="/images/ASCLLM.png" alt="Diagram of semantic camouflage, dynamic decoy nodes, and a barrier that keeps an attack out of the leader’s private context.">
-              </span>
-              <span class="tile-copy">
-                <span class="tile-kicker">Fourth author · JSSOFTWARE · CCF-B, in review</span>
-                <strong>Semantic camouflage</strong>
-                <span class="tile-brief">Camouflage and decoy nodes for agents that are easy to attack.</span>
-                <span class="zh">语义伪装模块，加上动态诱饵节点。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Oct 2025 to Oct 2026. Critical nodes in a multi-agent system are easy to attack. The work designs a semantic camouflage module and dynamic decoy nodes as a defense that can scale with the collaboration.</p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </article>
-
-    <article class="chapter" id="set">
+    <article class="chapter" id="agents">
       <div class="wrap chapter-grid">
         <header class="chapter-mark">
           <span class="num">03</span>
-          <h2>The set</h2>
-          <p class="mark-line">Keep the experience worth learning.</p>
-          <p class="zh">留下值得学的那一整库经验。</p>
+          <h2>Multi-agent coordination</h2>
+          <p class="mark-line">Communication and collaboration when agents share one physical goal.</p>
+          <p class="zh">EIM-MAS 用强化学习配合动态掩码训练通信网络，避免错误信息级联放大。</p>
         </header>
         <div class="tiles">
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
               <span class="tile-media contain">
-                <img src="/images/nio-driving.svg" alt="Diagram of reinforcement learning versus supervised finetuning, long-tail and chain-of-thought driving data, and VLA pre-research on RT and A0.">
+                <img src="/images/EIMMAS.png" alt="Diagram of a bias-propagation graph across agents, with reinforcement learning and a dynamic communication mask.">
               </span>
               <span class="tile-copy">
-                <span class="tile-kicker">NIO · Beijing · 2025.02–06</span>
-                <strong>Driving data algorithms</strong>
-                <span class="tile-brief">Reinforcement learning against supervised finetuning, then the data those models still need.</span>
-                <span class="zh">强化学习相对 SFT 的优势，以及训练还缺的数据。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Data-algorithm intern in the autonomous-driving research data team.</p>
+                <span class="tile-kicker">第一作者 · KAIS · CCF-B 在审 · 2025.09 至今</span>
+                <strong>EIM-MAS · 可信多智能体系统通信幻觉缓解</strong>
+                <span class="tile-brief">EIM-MAS · Reinforcement learning trains the communication network</span>
                 <ul>
-                  <li><strong>Reinforcement learning.</strong> Compared with supervised finetuning on traffic-light and traffic-facility detection, and on path planning.</li>
-                  <li><strong>Data construction.</strong> Driving data for training: long-tail scenes, chain-of-thought reasoning, and data expanded along several dimensions.</li>
-                  <li><strong>VLA pre-research.</strong> Tested whether RT-series and A0-series models can handle driving.</li>
+                  <li><strong>Information cascade.</strong> 针对多智能体系统显隐式错误信息级联放大问题，建模多机协同场景下信息的时空演化范式。</li>
+                  <li><strong>Reinforcement learning.</strong> EIM-MAS 用强化学习训练通信网络，并结合动态掩码机制，引导智能体在通信过程中解耦错误信息，实现差异化协同。</li>
                 </ul>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media contain">
-                <img src="/images/coowa-harness.svg" alt="Diagram of a closed-loop data harness that filters driving behavior and reaches 80 percent accuracy, beside a V-JEPA2+FM world model.">
               </span>
-              <span class="tile-copy">
-                <span class="tile-kicker">COOWA · Shanghai · 2026.04–06</span>
-                <strong>Data harness</strong>
-                <span class="tile-brief">Filter the training mix until accuracy reaches 80%.</span>
-                <span class="zh">闭环筛选和配比，模型准确率到 80%。</span>
-              </span>
-              <span class="tile-cue">Details</span>
             </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Data-algorithm intern in the autonomous-driving algorithm team.</p>
-                <ul>
-                  <li><strong>Data harness.</strong> A closed loop for driving-behavior data: dynamic filtering and an optimal mix, lifting model accuracy to 80%.</li>
-                  <li><strong>World-model pre-research.</strong> Whether a V-JEPA2+FM architecture can predict driving behavior.</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-          <article class="tile">
-            <button class="tile-hit" type="button" aria-expanded="false">
-              <span class="tile-media contain">
-                <img src="/images/seed-robot-data.svg" alt="Diagram of four-stage robot data labels, physical VLM supervision for space, dynamics and intention, and a data platform for RUA and VLA.">
-              </span>
-              <span class="tile-copy">
-                <span class="tile-kicker">ByteDance Seed · Beijing · 2026.09–11</span>
-                <strong>Robot data</strong>
-                <span class="tile-brief">Label operators, physical-VLM supervision, and the data platform.</span>
-                <span class="zh">标签算子、物理 VLM 监督，以及数据平台。</span>
-              </span>
-              <span class="tile-cue">Details</span>
-            </button>
-            <div class="tile-more">
-              <div class="tile-more-inner">
-                <p>Data-algorithm intern in Seed Model, Robotics.</p>
-                <ul>
-                  <li><strong>Diverse data generation.</strong> Four-stage label operators slice long-horizon interaction and produce more than ten robot-data fields, including skills and object attributes.</li>
-                  <li><strong>Physical VLM data.</strong> Supervision for physical space, dynamics estimation, and local intention, so the model learns spatial perception and action decisions.</li>
-                  <li><strong>Data infrastructure.</strong> Platform operators for RUA and VLA: multi-source heterogeneous data into the lake, then processing and packaging.</li>
-                </ul>
-              </div>
-            </div>
           </article>
         </div>
       </div>
@@ -666,8 +619,8 @@ sitemap: true
 
     <section class="close" id="close">
       <div class="wrap">
-        <p class="pull">Before embodied AI acts, what data should we <em>create</em>, and how should it <em>learn</em>?</p>
-        <p class="zh">探索具身智能数据的高效生成与学习范式。</p>
+        <p class="pull">Before embodied AI acts, what data should be <em>created</em>, and how should it <em>learn</em>?</p>
+        <p class="zh">探索高质高效的具身智能数据算法，以及强化学习相对 SFT 的训练范式。</p>
       </div>
     </section>
 
@@ -679,7 +632,7 @@ sitemap: true
             <li>
               <strong>Southeast University</strong>
               <span class="sub">Cyber Science · M.S. · Trustworthy AI Security · 2025.09 – 2028.06</span>
-              <span class="sub">规格化 GPA 82.7（前 8%）· 二等学习优秀奖学金</span>
+              <span class="sub">规格化 GPA 82.7（前 10%）· 二等学习优秀奖学金</span>
             </li>
             <li>
               <strong>Oriel College, Oxford</strong>
@@ -699,8 +652,29 @@ sitemap: true
             </li>
             <li>
               <strong>Languages and tools</strong>
-              <span class="sub">CET-6 596 · IELTS 7 · 广东潮州</span>
+              <span class="sub">CET-6 596 · IELTS 7</span>
               <span class="sub">Python · Linux · Harness · Codex, Claude, Cursor</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2>Publications</h2>
+          <ul>
+            <li>
+              <strong>多模态大语言模型幻觉的检测与量化评估</strong>
+              <span class="sub">First author · IMAVIS (CAS Q2) · 优秀毕业论文</span>
+            </li>
+            <li>
+              <strong>EIM-MAS · 可信多智能体系统通信幻觉缓解</strong>
+              <span class="sub">First author · KAIS (CCF-B), in review · 强化学习训练通信网络</span>
+            </li>
+            <li>
+              <strong>面向大语言模型多智能体系统的对抗性语义伪装</strong>
+              <span class="sub">Fourth author · JSSOFTWARE (CCF-B), in review</span>
+            </li>
+            <li>
+              <strong>增量式学习感知模型的目标检测方法及装置</strong>
+              <span class="sub">CN202411715425</span>
             </li>
           </ul>
         </div>
@@ -708,10 +682,11 @@ sitemap: true
           <h2>Links</h2>
           <ul>
             <li><a href="mailto:1206137707@qq.com">1206137707@qq.com</a></li>
+            <li><a href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a></li>
             <li><a href="tel:+8618938813098">18938813098</a></li>
             <li><a href="https://github.com/YUEFANG0211">GitHub</a></li>
-            <li><a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ">Google Scholar</a></li>
-            <li><a href="https://orcid.org/0009-0007-4469-789X">ORCID</a></li>
+            <li><a href="https://scholar.google.com/citations?user=eS4uC4IAAAAJ&amp;hl=zh-CN">Google Scholar</a></li>
+            <li><a href="https://www.linkedin.com/in/yue-fang-73315344a/">LinkedIn</a></li>
             <li><a href="/assets/%E6%96%B9%E6%82%A6-%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A6.pdf">CV</a></li>
             <li><a href="/publications/">Publications</a></li>
             <li><a href="/about/">Plain record</a></li>
@@ -724,6 +699,7 @@ sitemap: true
   <footer class="wrap">
     <span>© 2026 Yue Fang · 方悦</span>
     <a href="mailto:1206137707@qq.com">1206137707@qq.com</a>
+    <a href="mailto:yuefang979@gmail.com">yuefang979@gmail.com</a>
   </footer>
 
   <script>

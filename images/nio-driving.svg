@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
   <title id="title">NIO driving data</title>
-  <desc id="desc">Reinforcement learning compared with supervised finetuning, driving data for long-tail scenes and chain-of-thought, and VLA pre-research on RT and A0.</desc>
+  <desc id="desc">Reinforcement learning compared with supervised finetuning, driving data for long-tail scenes and chain-of-thought, and VLA pre-research on RT and pi-zero.</desc>
   <rect width="1600" height="1000" fill="#f7f4ee"/>
   <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
     <g>
@@ -63,7 +63,7 @@
     <g>
       <rect x="1070" y="40" width="490" height="920" rx="18" fill="#fff" stroke="#6d4aff" stroke-width="2"/>
       <text x="1100" y="96" fill="#6d4aff" font-size="28" font-weight="700">VLA pre-research</text>
-      <text x="1100" y="136" fill="#5e564c" font-size="20">驾驶领域的 RT / A0</text>
+      <text x="1100" y="136" fill="#5e564c" font-size="20">驾驶领域的 RT / π0</text>
       <rect x="1120" y="210" width="390" height="250" rx="16" fill="#120f1c"/>
       <path d="M1160 400 L1315 280 L1470 400" fill="none" stroke="#f5c518" stroke-width="8"/>
       <rect x="1240" y="390" width="150" height="40" rx="8" fill="#6d4aff"/>
@@ -72,7 +72,7 @@
       <rect x="1140" y="560" width="160" height="120" rx="14" fill="#2a1466"/>
       <text x="1220" y="630" text-anchor="middle" fill="#fff" font-size="32" font-weight="700">RT</text>
       <rect x="1330" y="560" width="160" height="120" rx="14" fill="#2a1466"/>
-      <text x="1410" y="630" text-anchor="middle" fill="#f5c518" font-size="32" font-weight="700">A0</text>
+      <text x="1410" y="630" text-anchor="middle" fill="#f5c518" font-size="32" font-weight="700">π0</text>
       <text x="1315" y="760" text-anchor="middle" fill="#1c1730" font-size="22">看图 · 说话 · 动作</text>
       <rect x="1160" y="810" width="310" height="90" rx="12" fill="#fff8dc" stroke="#f5c518"/>
       <text x="1315" y="864" text-anchor="middle" fill="#1c1730" font-size="22">验证能否用于驾驶</text>
