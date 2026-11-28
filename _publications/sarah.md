@@ -8,7 +8,8 @@ excerpt: 'This paper is about the number 1. The number 2 is left for future work
 date: 2026-10-01
 venue: 'IMAVIS'
 slidesurl: 'http://yuefang0211.github.io/files/sarah_slide1.pdf'
-paperurl: 'http://yuefang0211.github.io/files/sarah1.pdf'
+paperurl: 'https://www.sciencedirect.com/science/article/pii/S0262885626000442'
+codeurl: 'https://github.com/YUEFANG0211/Sarah'
 bibtexurl: 'http://yuefang0211.github.io/files/bibtex1.bib'
 citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 ---
@@ -21,6 +22,7 @@ citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 
 </style>
 
 <div class="sarah-page">
+<p><a href="https://www.sciencedirect.com/science/article/pii/S0262885626000442">Paper</a> · <a href="https://github.com/YUEFANG0211/Sarah">Code</a></p>
 Sarah (Hallucination Detection for Large Vision Language Models with Semantic Information Locator and Purifier in Uncertainty Quantification Method) is a novel hallucination detection framework grounded in uncertainty quantification method. 
 
 <!-- ===== 多媒体展示：视频（含题注） ===== -->
