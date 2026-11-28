@@ -113,13 +113,11 @@ sitemap: true
     .nav-links a.is-active, .nav-links a:hover { color: var(--yellow); }
     .hero {
       position: relative;
-      min-height: 100svh;
-      display: flex;
-      align-items: center;
+      display: block;
       box-sizing: border-box;
-      padding: 6.5rem 0 4rem;
+      padding: 1.6rem 0 1.15rem;
       background:
-        linear-gradient(180deg, rgba(7, 6, 11, 0.25) 0%, rgba(7, 6, 11, 0.15) 46%, rgba(7, 6, 11, 0.78) 82%, #07060b 100%),
+        linear-gradient(180deg, rgba(7, 6, 11, 0.55) 0%, rgba(7, 6, 11, 0.42) 58%, #07060b 100%),
         linear-gradient(90deg, rgba(7, 6, 11, 0.9) 0%, rgba(7, 6, 11, 0.72) 34%, rgba(7, 6, 11, 0.28) 62%, rgba(7, 6, 11, 0.38) 100%),
         url("/images/hero-robots.jpg") 62% 42% / cover no-repeat;
     }
@@ -163,11 +161,11 @@ sitemap: true
       color: var(--yellow);
     }
     h1 {
-      margin: 0; max-width: none;
+      margin: 0; max-width: 16em;
       font-family: var(--serif);
       font-weight: 500;
-      font-size: clamp(3.15rem, 4.6vw, 4.7rem);
-      line-height: 1.22; letter-spacing: -0.015em;
+      font-size: clamp(2.15rem, 3.3vw, 3.35rem);
+      line-height: 1.18; letter-spacing: -0.015em;
     }
     h1 em { font-style: italic; font-weight: 450; color: var(--yellow); }
     .hero-lead > .zh { margin-top: 0.4rem; color: #b3aea4; }
@@ -176,7 +174,8 @@ sitemap: true
       font-family: var(--zh); font-size: 0.95rem; line-height: 1.55;
       color: var(--purple-soft);
     }
-    .dek { max-width: 38rem; margin: 1.35rem 0 0; color: var(--ink); font-size: 1.16rem; }
+    .dek { max-width: 38rem; margin: 0.85rem 0 0; color: var(--ink); font-size: 1.05rem; }
+    .hero .orgs { margin-top: 1.15rem; }
     .roles { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.8rem; }
     .role {
       min-width: 220px; padding: 0.85rem 1rem 0.95rem;
@@ -189,7 +188,7 @@ sitemap: true
     }
     .role strong { display: block; margin-top: 0.2rem; font-weight: 600; }
     .role .zh { margin-top: 0.15rem; font-size: 0.82rem; color: var(--purple-soft); }
-    .below { padding: 3.2rem 0 4.5rem; }
+    .below { padding: 1.15rem 0 3.2rem; }
     .spine { margin: 2.2rem 0 0.8rem; color: var(--muted); }
     .beats {
       list-style: none; margin: 0; padding: 0;
@@ -334,7 +333,7 @@ sitemap: true
     }
     .close .zh { color: var(--purple-deep); opacity: 1; }
     .record { padding: 4.5rem 0 3rem; }
-    .facts { display: grid; grid-template-columns: 1.05fr 0.9fr 1.15fr; gap: 2rem; }
+    .facts { display: grid; grid-template-columns: 1.65fr 0.85fr 0.75fr; gap: 2rem; }
     .facts h2 {
       margin: 1.6rem 0 1rem; font-family: var(--sans); font-weight: 600;
       font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--yellow);
@@ -361,10 +360,9 @@ sitemap: true
       .chapter-mark { display: block; }
       .num { grid-row: auto; }
       .hero {
-        min-height: 100svh;
-        padding: 5.5rem 0 3rem;
+        padding: 1.2rem 0 1rem;
         background:
-          linear-gradient(180deg, rgba(7, 6, 11, 0.78) 0%, rgba(7, 6, 11, 0.62) 48%, #07060b 100%),
+          linear-gradient(180deg, rgba(7, 6, 11, 0.72) 0%, rgba(7, 6, 11, 0.55) 70%, #07060b 100%),
           url("/images/hero-robots.jpg") 62% 40% / cover no-repeat;
       }
       .hero-lead { width: min(1120px, calc(100% - 32px)); }
@@ -401,9 +399,9 @@ sitemap: true
         </div>
       </div>
       <nav class="nav-links" aria-label="Sections">
-        <a href="#engine" data-spy>Data</a>
-        <a href="#perception" data-spy>Perception</a>
-        <a href="#agents" data-spy>Agents</a>
+        <a href="#data" data-spy>High-quality data</a>
+        <a href="#learning" data-spy>Learning</a>
+        <a href="#agents" data-spy>Multi-agent system</a>
         <a href="#record" data-spy>Record</a>
       </nav>
     </div>
@@ -414,13 +412,8 @@ sitemap: true
       <div class="hero-lead">
         <h1>Before embodied AI acts,<br>what data should be <em>created</em>,<br>and how should it <em>learn</em>?</h1>
         <!-- <p class="zh">探索高质高效的具身智能数据算法，以及强化学习相对 SFT 的训练范式。</p><br> -->
-        <p class="dek">I am Yue Fang (方悦). I work on data algorithms and training paradigms for robotics and autonomous driving.</p><br>
-      </div>
-    </section>
-
-    <section class="below">
-      <div class="wrap">
-      <ul class="orgs">
+        <p class="dek">I am Yue Fang (方悦). I work on data algorithms and training paradigms for robotics and autonomous driving.</p>
+        <ul class="orgs">
             <li>
               <img src="/images/seed.png" alt="ByteDance Seed">
               <span><strong>ByteDance · Seed Model · Robotics</strong><small>2026.09–11 · data algorithms</small></span>
@@ -446,42 +439,49 @@ sitemap: true
               <span><strong>BJTU</strong><small>2021–2025 · Bachelor's degree</small></span>
             </li>
           </ul>
+      </div>
+    </section>
+
+    <section class="below">
+      <div class="wrap">
+        <p class="spine">High-quality data as fuel. Learning as trigger. Multi-agent system as amplifier.</p>
+        <!-- <p class="zh">高质量数据是燃料，学习是触发，多智能体系统是放大器。</p> -->
         <ol class="beats">
         <li>
-          <a href="#engine">
+          <a href="#data">
             <span class="n">01</span>
-            <strong>Data</strong>
-            <span>Data generation pipeline,data flywheel and different triaining paradigms.</span>
-            <span class="zh">造数、配比、自演进、强化学习、SFT</span>
+            <strong>High-quality data</strong>
+            <span>The fuel. Generate it, mine it, and set the mix.</span>
+            <span class="zh">燃料。造数、挖掘、配比。</span>
           </a>
         </li>
         <li>
-          <a href="#perception">
+          <a href="#learning">
             <span class="n">02</span>
-            <strong>Perception</strong>
-            <span>Hallucination detection and mitigation, incremental learning.</span>
-            <span class="zh">幻觉量化，增量学习</span>
+            <strong>Learning</strong>
+            <span>The trigger. Learn correctly and effectively.</span>
+            <span class="zh">触发。学对，也学得进去。</span>
           </a>
         </li>
         <li>
           <a href="#agents">
             <span class="n">03</span>
-            <strong>Multi-agent</strong>
-            <span>Multi-agent collaboration, system hallucination.</span>
-            <span class="zh">多智能体协作与系统错误累积</span>
+            <strong>Multi-agent system</strong>
+            <span>The amplifier. One mistake can spread through the team.</span>
+            <span class="zh">放大器。一个错误会在系统里被放大。</span>
           </a>
         </li>
       </ol>
       </div>
     </section>
 
-    <article class="chapter" id="engine">
+    <article class="chapter" id="data">
       <div class="wrap chapter-grid">
         <header class="chapter-mark">
           <span class="num">01</span>
-          <h2>The data engine</h2>
-          <p class="mark-line">Generating physical data, and testing reinforcement learning against SFT.</p>
-          <p class="zh">设计优质数据与训练范式从真实物理世界提取经验。</p>
+          <h2>High-quality data</h2>
+          <p class="mark-line">The fuel. What the model is allowed to learn from.</p>
+          <p class="zh">高质量数据是燃料。从真实物理世界提取值得学的经验。</p>
         </header>
         <div class="tiles">
           <article class="tile">
@@ -520,16 +520,16 @@ sitemap: true
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
               <span class="tile-media contain">
-                <img src="/images/nio-driving.svg" alt="Diagram comparing reinforcement learning with supervised finetuning, and testing RT and pi-zero VLA models on driving data.">
+                <img src="/images/nio-intern.png" alt="Diagram comparing reinforcement learning with supervised finetuning, and testing RT and pi-zero VLA models on driving data.">
               </span>
               <span class="tile-copy">
                 <span class="tile-kicker">蔚来 · 北京 · 自动驾驶研发数据算法 · 2025.02–06</span>
                 <strong>强化学习相较于 SFT</strong>
                 <span class="tile-brief">Reinforcement learning vs SFT · Data construction · VLA</span>
-                <ul>
+                <ul>  
                   <li><strong>Reinforcement learning.</strong> 对比验证强化学习相较于 SFT 在红绿灯及交通设施检测、路径规划等驾驶任务中的效果优势。</li>
                   <li><strong>Data construction.</strong> 围绕模型训练需求构建高质量驾驶数据，补充长尾场景数据、CoT 推理数据及多维度扩展数据。</li>
-                  <li><strong>VLA.</strong> 实验验证 RT 系列、A0 系列等在驾驶领域的能力。</li>
+                  <li><strong>VLA.</strong> 实验验证 RT 系列、pi0 系列等在驾驶领域的能力。</li>
                 </ul>
               </span>
             </button>
@@ -538,13 +538,13 @@ sitemap: true
       </div>
     </article>
 
-    <article class="chapter band" id="perception">
+    <article class="chapter band" id="learning">
       <div class="wrap chapter-grid">
         <header class="chapter-mark">
           <span class="num">02</span>
-          <h2>Perception and alignment</h2>
-          <p class="mark-line">Ensuring model reliability in open scenarios.</p>
-          <p class="zh">降低模型幻觉，实现增量学习，避免灾难性遗忘。</p>
+          <h2>Learning</h2>
+          <p class="mark-line">The trigger. Learning correctly and effectively.</p>
+          <p class="zh">学习触发模型能力。降低幻觉，增量学习，避免灾难性遗忘。</p>
         </header>
         <div class="tiles">
           <article class="tile">
@@ -592,9 +592,9 @@ sitemap: true
       <div class="wrap chapter-grid">
         <header class="chapter-mark">
           <span class="num">03</span>
-          <h2>Multi-agent coordination</h2>
-          <p class="mark-line">Communication and collaboration when agents share one physical goal.</p>
-          <p class="zh">EIM-MAS 用强化学习配合动态掩码训练通信网络，避免错误信息级联放大。</p>
+          <h2>Multi-agent system</h2>
+          <p class="mark-line">The amplifier. A shared plan can spread one mistake.</p>
+          <p class="zh">多智能体系统是放大器。EIM-MAS 用强化学习训练通信网络，避免错误被放大。</p>
         </header>
         <div class="tiles">
           <article class="tile">
@@ -604,7 +604,7 @@ sitemap: true
               </span>
               <span class="tile-copy">
                 <span class="tile-kicker">第一作者 · KAIS · CCF-B 在审 · 2025.09 至今</span>
-                <strong>EIM-MAS · 可信多智能体系统通信幻觉缓解</strong>
+                <strong>可信多智能体系统通信幻觉缓解</strong>
                 <span class="tile-brief">EIM-MAS · Reinforcement learning trains the communication network</span>
                 <ul>
                   <li><strong>Information cascade.</strong> 针对多智能体系统显隐式错误信息级联放大问题，建模多机协同场景下信息的时空演化范式。</li>
@@ -620,7 +620,7 @@ sitemap: true
     <section class="close" id="close">
       <div class="wrap">
         <p class="pull">Before embodied AI acts, what data should be <em>created</em>, and how should it <em>learn</em>?</p>
-        <p class="zh">探索高质高效的具身智能数据算法与训练范式。</p>
+        <!-- <p class="zh">高质量数据是燃料，学习是触发器，多智能体系统是放大器。</p> -->
       </div>
     </section>
 
@@ -665,7 +665,7 @@ sitemap: true
               <span class="sub">First author · IMAVIS (CAS Q2) · 优秀毕业论文</span>
             </li>
             <li>
-              <strong>EIM-MAS · 可信多智能体系统通信幻觉缓解</strong>
+              <strong>可信多智能体系统通信幻觉缓解</strong>
               <span class="sub">First author · KAIS (CCF-B), in review · 强化学习训练通信网络</span>
             </li>
             <li>
@@ -673,7 +673,7 @@ sitemap: true
               <span class="sub">Fourth author · JSSOFTWARE (CCF-B), in review</span>
             </li>
             <li>
-              <strong>增量式学习感知模型的目标检测方法及装置</strong>
+              <strong>增量式学习感知模型的目标检测方法</strong>
               <span class="sub">CN202411715425</span>
             </li>
           </ul>
