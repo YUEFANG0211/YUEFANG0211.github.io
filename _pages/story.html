@@ -161,12 +161,13 @@ sitemap: true
       color: var(--yellow);
     }
     h1 {
-      margin: 0; max-width: 16em;
+      margin: 0; max-width: none;
       font-family: var(--serif);
       font-weight: 500;
       font-size: clamp(2.15rem, 3.3vw, 3.35rem);
       line-height: 1.18; letter-spacing: -0.015em;
     }
+    .hero-q { white-space: nowrap; }
     h1 em { font-style: italic; font-weight: 450; color: var(--yellow); }
     .hero-lead > .zh { margin-top: 0.4rem; color: #b3aea4; }
     .zh {
@@ -174,7 +175,7 @@ sitemap: true
       font-family: var(--zh); font-size: 0.95rem; line-height: 1.55;
       color: var(--purple-soft);
     }
-    .dek { max-width: 38rem; margin: 0.85rem 0 0; color: var(--ink); font-size: 1.05rem; }
+    .dek { max-width: none; margin: 0.85rem 0 0; color: var(--ink); font-size: 1.05rem; white-space: nowrap; }
     .hero .orgs { margin-top: 1.15rem; }
     .roles { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.8rem; }
     .role {
@@ -367,6 +368,7 @@ sitemap: true
       }
       .hero-lead { width: min(1120px, calc(100% - 32px)); }
       h1 { font-size: 1.85rem; line-height: 1.28; }
+      .hero-q, .dek { white-space: normal; }
       .chapter { padding: 3.4rem 0; }
       .chapter-mark { position: static; margin-bottom: 1.1rem; }
       .num { font-size: 2.4rem; }
@@ -410,7 +412,7 @@ sitemap: true
   <main id="top">
     <section class="hero">
       <div class="hero-lead">
-        <h1>Before embodied AI acts,<br>what data should be <em>created</em>,<br>and how should it <em>learn</em>?</h1>
+        <h1>Before embodied AI acts,<br><span class="hero-q">what data should be <em>created</em>, and how should it <em>learn</em>?</span></h1>
         <!-- <p class="zh">探索高质高效的具身智能数据算法，以及强化学习相对 SFT 的训练范式。</p><br> -->
         <p class="dek">I am Yue Fang (方悦). I work on data algorithms and training paradigms for robotics and autonomous driving.</p>
         <ul class="orgs">
@@ -504,7 +506,7 @@ sitemap: true
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
               <span class="tile-media contain">
-                <img src="/images/coowa-harness.svg" alt="Diagram of a closed-loop driving-data harness and a V-JEPA2+FM world model.">
+                <img src="/images/coowa-shixi.png" alt="Diagram of a closed-loop driving-data harness and a V-JEPA2+FM world model.">
               </span>
               <span class="tile-copy">
                 <span class="tile-kicker">酷哇科技 · 上海 · 自动驾驶算法 · 2026.04–06</span>
