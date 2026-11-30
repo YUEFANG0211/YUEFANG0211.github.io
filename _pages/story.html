@@ -9,13 +9,13 @@ sitemap: true
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yue Fang — Data flywheel and model reliability for Physical AI</title>
-  <meta name="description" content="Yue Fang builds the data flywheel and model reliability for Physical AI, across autonomous driving and robotics.">
+  <title>Yue Fang</title>
+  <meta name="description" content="Yue Fang's personal homepage.">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://yuefang0211.github.io/">
   <link rel="icon" href="/images/favicon.svg">
-  <meta property="og:title" content="Yue Fang — Data flywheel and model reliability for Physical AI">
-  <meta property="og:description" content="Data generation, curation, hallucination detection, and multi-agent communication for autonomous driving and robotics.">
+  <meta property="og:title" content="Yue Fang">
+  <meta property="og:description" content="Yue Fang's personal homepage.">
   <meta property="og:image" content="https://yuefang0211.github.io/images/profile.png">
   <meta property="og:url" content="https://yuefang0211.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,7 +42,7 @@ sitemap: true
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .bar { display: none; }
-      .tile-more { transition: none; }
+      .tile-more, .beat-art img, .beat-art::after { transition: none; animation: none; }
     }
     body {
       margin: 0;
@@ -194,12 +194,44 @@ sitemap: true
     .beats {
       list-style: none; margin: 0; padding: 0;
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem;
+      align-items: start;
     }
     .beats a {
       display: flex; flex-direction: column; gap: 0.35rem;
       padding: 0.9rem 1rem 1rem;
       text-decoration: none; background: var(--panel);
       border: 1px solid rgba(109, 74, 255, 0.35);
+      overflow: hidden;
+    }
+    .beats a:has(.beat-art) { gap: 0; padding: 0; }
+    .beat-art {
+      display: block; overflow: hidden; line-height: 0;
+      background: #0c0a14;
+    }
+    .beat-art img {
+      width: 100%; height: auto; display: block;
+      transform: scale(1);
+      transition: transform 0.7s ease, filter 0.7s ease;
+      animation: beat-glow 4.5s ease-in-out infinite;
+    }
+    .beats a:hover .beat-art img { transform: scale(1.035); filter: brightness(1.08); }
+    .beat-art::after {
+      content: ""; display: block; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--yellow), transparent);
+      background-size: 45% 100%; background-repeat: no-repeat;
+      animation: beat-sweep 3.2s ease-in-out infinite;
+    }
+    .beat-copy {
+      display: flex; flex-direction: column; gap: 0.35rem;
+      padding: 0.9rem 1rem 1rem;
+    }
+    @keyframes beat-glow {
+      0%, 100% { filter: brightness(1); }
+      50% { filter: brightness(1.12); }
+    }
+    @keyframes beat-sweep {
+      0% { background-position: -40% 0; }
+      100% { background-position: 160% 0; }
     }
     .beats a:hover { border-color: var(--yellow); background: #1a1530; }
     .beats .n {
@@ -247,10 +279,10 @@ sitemap: true
       display: block; width: 100%; aspect-ratio: 16 / 10;
       background: #100e18; overflow: hidden;
     }
-    .tile-media.contain { background: #f7f4ee; }
+    .tile-media.contain { aspect-ratio: auto; height: auto; background: transparent; overflow: visible; }
     .tile-media img { width: 100%; height: 100%; object-fit: cover; }
     .tile-media.photo img { object-position: 62% 42%; }
-    .tile-media.contain img { object-fit: contain; }
+    .tile-media.contain img { width: 100%; height: auto; object-fit: unset; }
     .tile-copy {
       display: flex; flex-direction: column; gap: 0.28rem;
       padding: 0.9rem 1rem 1rem;
@@ -451,18 +483,26 @@ sitemap: true
         <ol class="beats">
         <li>
           <a href="#data">
-            <span class="n">01</span>
-            <strong>High-quality data</strong>
-            <span>The fuel. Generate it, mine it, and set the mix.</span>
-            <span class="zh">燃料。造数、挖掘、配比。</span>
+            <span class="beat-art">
+              <img src="/images/embodied-data.jpg" alt="Embodied data: physical world, trajectories, evaluation metrics, and a stack of real, simulation, and human data.">
+            </span>
+            <span class="beat-copy">
+              <span class="n">01</span>
+              <strong>High-quality data</strong>
+              <span>The fuel. Generate it, mine it, and set the mix.</span>
+            </span>
           </a>
         </li>
         <li>
           <a href="#learning">
-            <span class="n">02</span>
-            <strong>Learning</strong>
-            <span>The trigger. Learn correctly and effectively.</span>
-            <span class="zh">触发。学对，也学得进去。</span>
+            <span class="beat-art">
+              <img src="/images/embodied-generation.jpg" alt="Embodied data generation from CV, VLM, VLA, and world-model synthetic data.">
+            </span>
+            <span class="beat-copy">
+              <span class="n">02</span>
+              <strong>Learning</strong>
+              <span>The trigger. Learn correctly and effectively.</span>
+            </span>
           </a>
         </li>
         <li>
@@ -470,7 +510,7 @@ sitemap: true
             <span class="n">03</span>
             <strong>Multi-agent system</strong>
             <span>The amplifier. One mistake can spread through the team.</span>
-            <span class="zh">放大器。一个错误会在系统里被放大。</span>
+            <!-- <span class="zh">放大器。一个错误会在系统里被放大。</span> -->
           </a>
         </li>
       </ol>
@@ -485,6 +525,7 @@ sitemap: true
           <p class="mark-line">The fuel. What the model is allowed to learn from.</p>
           <p class="zh">高质量数据是燃料。从真实物理世界提取值得学的经验。</p>
         </header>
+        
         <div class="tiles">
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
@@ -496,7 +537,7 @@ sitemap: true
                 <strong>数据算法实习生</strong>
                 <span class="tile-brief">Diversity data · Physical VLM · Data infra</span>
                 <ul>
-                  <li><strong>Diversity data.</strong> 设计四阶段标签算子，实现长程交互数据切片，产出技能、物品属性等 10 余类机器人数据字段。</li>
+                  <li><strong>Diversity data.</strong> 设计四阶段标签算子，支持百万级别多源异构机器人长程数据的细粒度切片标注。</li>
                   <li><strong>Physical VLM.</strong> 为 VLM 提供物理空间与动力学估算、局部意图理解等监督信号，培养模型空间感知与行为决策能力。</li>
                   <li><strong>Data infra.</strong> 参与数据平台算子研发，面向 RUA、VLA 等场景提供多源异构数据入湖、处理与打包等服务。</li>
                 </ul>
@@ -514,7 +555,7 @@ sitemap: true
                 <span class="tile-brief">Data harness · World model</span>
                 <ul>
                   <li><strong>Data harness.</strong> 构建面向驾驶行为的闭环训练数据优化链路，实现训练数据动态筛选与最优配比，提升模型准确率至 80%。</li>
-                  <li><strong>World model.</strong> 探索使用 V-JEPA2+FM 架构实现驾驶行为预测的可行性。</li>
+                  <li><strong>World model.</strong> 探索使用世界模型实现自动驾驶仿真数据合成。</li>
                 </ul>
               </span>
             </button>
@@ -548,6 +589,7 @@ sitemap: true
           <p class="mark-line">The trigger. Learning correctly and effectively.</p>
           <p class="zh">学习触发模型能力。降低幻觉，增量学习，避免灾难性遗忘。</p>
         </header>
+        
         <div class="tiles">
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
@@ -596,7 +638,7 @@ sitemap: true
           <span class="num">03</span>
           <h2>Multi-agent system</h2>
           <p class="mark-line">The amplifier. A shared plan can spread one mistake.</p>
-          <p class="zh">多智能体系统是放大器。EIM-MAS 用强化学习训练通信网络，避免错误被放大。</p>
+          <p class="zh">多智能体系统是放大器。具身智能是物理世界的 agent，现有 agent 多在数字世界里协作。EIM-MAS 用强化学习训练通信网络，避免错误被放大。</p>
         </header>
         <div class="tiles">
           <article class="tile">
@@ -612,6 +654,7 @@ sitemap: true
             </button>
             <div class="tile-copy">
               <ul>
+                <li><strong>Physical-world agents.</strong> 具身智能是物理世界里的 agent，现有的 agent 多是数字世界的 agent。EIM-MAS 把通信幻觉接到具身协同上：错误若在通信里扩散，就会变成物理世界里的动作。</li>
                 <li><strong>Information cascade.</strong> 针对多智能体系统显隐式错误信息级联放大问题，建模多机协同场景下信息的时空演化范式。</li>
                 <li><strong>Reinforcement learning.</strong> EIM-MAS 用强化学习训练通信网络，并结合动态掩码机制，引导智能体在通信过程中解耦错误信息，实现差异化协同。</li>
               </ul>
