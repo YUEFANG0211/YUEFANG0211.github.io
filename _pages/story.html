@@ -454,7 +454,7 @@ sitemap: true
             </li>
             <li>
               <img src="/images/coowa.png" alt="COOWA">
-              <span><strong>COOWA</strong><small>2026 · data harness for autonomous driving</small></span>
+              <span><strong>COOWA</strong><small>2026.05–07 · data harness for autonomous driving</small></span>
             </li>
             <li>
               <img src="/images/nio.png" alt="NIO">
@@ -535,11 +535,10 @@ sitemap: true
               <span class="tile-copy">
                 <span class="tile-kicker">字节跳动 · 北京 · Seed Model · Robotics · 2026.09–11</span>
                 <strong>数据算法实习生</strong>
-                <span class="tile-brief">Diversity data · Physical VLM · Data infra</span>
+                <span class="tile-brief">Annotation pipeline · Physical VLM</span>
                 <ul>
-                  <li><strong>Diversity data.</strong> 设计四阶段标签算子，支持百万级别多源异构机器人长程数据的细粒度切片标注。</li>
+                  <li><strong>Annotation pipeline.</strong> 结合模型训练和提示词工程进行动作时序分割、语义标注和属性分析，实现百万级别多源异构机器人操作视频的多样化 schema 生产与质量管理。</li>
                   <li><strong>Physical VLM.</strong> 为 VLM 提供物理空间与动力学估算、局部意图理解等监督信号，培养模型空间感知与行为决策能力。</li>
-                  <li><strong>Data infra.</strong> 参与数据平台算子研发，面向 RUA、VLA 等场景提供多源异构数据入湖、处理与打包等服务。</li>
                 </ul>
               </span>
             </button>
@@ -547,15 +546,15 @@ sitemap: true
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
               <span class="tile-media contain">
-                <img src="/images/coowa-shixi.png" alt="Diagram of a closed-loop driving-data harness and a V-JEPA2+FM world model.">
+                <img src="/images/coowa-shixi.png" alt="Diagram of a closed-loop driving-data harness and world-model simulation.">
               </span>
               <span class="tile-copy">
-                <span class="tile-kicker">酷哇科技 · 上海 · 自动驾驶算法 · 2026.04–06</span>
-                <strong>算法实习生</strong>
+                <span class="tile-kicker">酷哇科技 · 上海 · 自动驾驶算法 · 2026.05–07</span>
+                <strong>数据算法实习生</strong>
                 <span class="tile-brief">Data harness · World model</span>
                 <ul>
-                  <li><strong>Data harness.</strong> 构建面向驾驶行为的闭环训练数据优化链路，实现训练数据动态筛选与最优配比，提升模型准确率至 80%。</li>
-                  <li><strong>World model.</strong> 探索使用世界模型实现自动驾驶仿真数据合成。</li>
+                  <li><strong>Data harness.</strong> 探索构建面向驾驶行为训练的闭环数据飞轮，实现训练数据动态筛选与配比调优，部分任务准确率至 80%。</li>
+                  <li><strong>World model.</strong> 探索使用 Cosmos Drive Dreams 等世界模型实现自动驾驶仿真数据合成。</li>
                 </ul>
               </span>
             </button>
@@ -563,16 +562,16 @@ sitemap: true
           <article class="tile">
             <button class="tile-hit" type="button" aria-expanded="false">
               <span class="tile-media contain">
-                <img src="/images/nio-intern.png" alt="Diagram comparing reinforcement learning with supervised finetuning, and testing RT and pi-zero VLA models on driving data.">
+                <img src="/images/nio-intern.png" alt="Diagram of reinforcement learning versus SFT, driving VLA evaluation, and diffusion-based long-tail data.">
               </span>
               <span class="tile-copy">
                 <span class="tile-kicker">蔚来 · 北京 · 自动驾驶研发数据算法 · 2025.02–06</span>
-                <strong>强化学习相较于 SFT</strong>
-                <span class="tile-brief">Reinforcement learning vs SFT · Data construction · VLA</span>
-                <ul>  
-                  <li><strong>Reinforcement learning.</strong> 对比验证强化学习相较于 SFT 在红绿灯及交通设施检测、路径规划等驾驶任务中的效果优势。</li>
-                  <li><strong>Data construction.</strong> 围绕模型训练需求构建高质量驾驶数据，补充长尾场景数据、CoT 推理数据及多维度扩展数据。</li>
-                  <li><strong>VLA.</strong> 实验验证 RT 系列、pi0 系列等在驾驶领域的能力。</li>
+                <strong>数据算法实习生</strong>
+                <span class="tile-brief">RL+VLM · VLA · CoT+Diffusion</span>
+                <ul>
+                  <li><strong>RL+VLM.</strong> 对比验证强化学习（GRPO/PPO）相较 SFT 在红绿灯及交通设施检测、路径规划等驾驶任务中的效果优势。</li>
+                  <li><strong>VLA.</strong> 在 Carla 仿真环境中调用 Bench2Drive，对 SimLingo、AutoVLA、Drive-A0 等自驾 VLA 进行实验评估。</li>
+                  <li><strong>CoT+Diffusion.</strong> 构造多样化思维链引导模型思考，调用生成式扩散模型对 NuScenes 数据进行长尾场景补充。</li>
                 </ul>
               </span>
             </button>
@@ -603,7 +602,7 @@ sitemap: true
               </span>
             </button>
             <div class="tile-copy">
-              <p>针对 VLM 在复杂场景易产生的空间感知与属性判断等幻觉，对模型输出自然语言进行横纵双向语义处理，提出基于不确定性量化的零参考黑盒评估框架，在复杂开放场景下实现 VLM 输出置信度的精准量化。优秀毕业论文。</p>
+              <p>针对 VLM 在复杂场景易产生的感知、时空、逻辑与物理等幻觉，对模型输出进行横纵双向语义处理，提出基于不确定性量化的零参考黑盒评估框架，在开放任务中实现对模型输出幻觉的量化与检测。优秀毕业论文。</p>
               <p class="tile-links">
                 <a href="https://github.com/YUEFANG0211/Sarah">Code</a>
                 <a href="/publication/sarah">Paper</a>
@@ -616,14 +615,14 @@ sitemap: true
                 <img src="/images/meta.png" alt="A street scene read by a stereo perception system, with boxes on cars, riders, and pedestrians.">
               </span>
               <span class="tile-copy">
-                <span class="tile-kicker">清华大学车辆与运载学院智能出行所 · 北京 · 2024.05–11</span>
+                <span class="tile-kicker">清华大学车辆与运载学院智能出行所 · 北京 · 联合培养实习生 · 2024.05–11</span>
                 <strong>增量式学习感知</strong>
-                <span class="tile-brief">Incremental perception · Patent</span>
+                <span class="tile-brief">Meta-learning · Zero-shot detection · Patent</span>
               </span>
             </button>
             <div class="tile-copy">
               <ul>
-                <li><strong>Incremental perception.</strong> 面向自驾在未知场景下的目标检测精度及灾难性遗忘问题，提供一种基于增量式学习的感知模型目标检测方法。</li>
+                <li><strong>Incremental perception.</strong> 面向具身模型的 Zero-Shot 目标检测能力及灾难性遗忘问题，提供一种基于元学习的感知模型增量目标检测方法。</li>
                 <li><strong>Patent.</strong> 项目已转化为专利《一种基于增量式学习的感知模型的目标检测方法及装置》，申请号 <a href="https://pss-system.cponline.cnipa.gov.cn/retrieveList?prevPageTit=changgui" target="_blank" rel="noopener noreferrer">CN202411715425</a>。</li>
               </ul>
             </div>
@@ -648,15 +647,15 @@ sitemap: true
               </span>
               <span class="tile-copy">
                 <span class="tile-kicker">第一作者 · KAIS · CCF-B 在审 · 2025.09 至今</span>
-                <strong>可信多智能体系统通信幻觉缓解</strong>
-                <span class="tile-brief">EIM-MAS · Reinforcement learning trains the communication network</span>
+                <strong>多智能体交互轨迹建模与通信幻觉缓解</strong>
+                <span class="tile-brief">EIM-MAS · Interaction trajectories · Reinforcement learning</span>
               </span>
             </button>
             <div class="tile-copy">
               <ul>
                 <li><strong>Physical-world agents.</strong> 具身智能是物理世界里的 agent，现有的 agent 多是数字世界的 agent。EIM-MAS 把通信幻觉接到具身协同上：错误若在通信里扩散，就会变成物理世界里的动作。</li>
-                <li><strong>Information cascade.</strong> 针对多智能体系统显隐式错误信息级联放大问题，建模多机协同场景下信息的时空演化范式。</li>
-                <li><strong>Reinforcement learning.</strong> EIM-MAS 用强化学习训练通信网络，并结合动态掩码机制，引导智能体在通信过程中解耦错误信息，实现差异化协同。</li>
+                <li><strong>Interaction trajectories.</strong> 针对多智能体系统显隐式错误信息级联放大问题，构建多智能体交互轨迹数据，建模多智能体错误交互的时空演化范式。</li>
+                <li><strong>Reinforcement learning.</strong> 结合强化学习与动态掩码机制构建通信网络，引导智能体在通信过程中解耦错误信息，实现差异化协同。</li>
               </ul>
               <p class="tile-links">
                 <a href="https://github.com/YUEFANG0211/EIM-MAS">Code</a>
@@ -683,11 +682,11 @@ sitemap: true
             <li>
               <strong>Southeast University</strong>
               <span class="sub">Cyber Science · M.S. · Trustworthy AI Security · 2025.09 – 2028.06</span>
-              <span class="sub">规格化 GPA 82.7（前 10%）· 二等学习优秀奖学金</span>
+              <span class="sub">规格化 GPA 82.7（前 8%）· 二等学习优秀奖学金</span>
             </li>
             <li>
               <strong>Oriel College, Oxford</strong>
-              <span class="sub">Summer exchange · 2026.07 – 2026.08 · grade A+</span>
+              <span class="sub">Summer exchange · 2026.08 · grade A+</span>
               <span class="sub">AI algorithms, symbolic AI, AI safety</span>
             </li>
             <li>
@@ -704,7 +703,7 @@ sitemap: true
             <li>
               <strong>Languages and tools</strong>
               <span class="sub">CET-6 596 · IELTS 7</span>
-              <span class="sub">Python · Linux · Harness · Codex, Claude, Cursor</span>
+              <span class="sub">Python · Vibe Coding（Codex, Claude, Cursor）· Harness · Linux</span>
             </li>
           </ul>
         </div>
@@ -716,12 +715,12 @@ sitemap: true
               <span class="sub">First author · IMAVIS (CAS Q2) · 优秀毕业论文</span>
             </li>
             <li>
-              <strong><a href="/publication/eim-mas">可信多智能体系统通信幻觉缓解</a></strong>
-              <span class="sub">First author · KAIS (CCF-B), in review · 强化学习训练通信网络</span>
+              <strong><a href="/publication/eim-mas">多智能体交互轨迹建模与通信幻觉缓解</a></strong>
+              <span class="sub">First author · KAIS (CCF-B), in review · 强化学习与动态掩码</span>
             </li>
             <li>
               <strong>面向大语言模型多智能体系统的对抗性语义伪装</strong>
-              <span class="sub">Fourth author · JSSOFTWARE (CCF-B), in review</span>
+              <span class="sub">Fourth author · JSSOFTWARE (CCF-B), in review · 语义伪装与动态诱饵节点</span>
             </li>
             <li>
               <strong>增量式学习感知模型的目标检测方法</strong>
