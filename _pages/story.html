@@ -115,7 +115,7 @@ sitemap: true
       position: relative;
       display: block;
       box-sizing: border-box;
-      padding: 1.6rem 0 1.15rem;
+      padding: 1.15rem 0 0.35rem;
       background:
         linear-gradient(180deg, rgba(7, 6, 11, 0.55) 0%, rgba(7, 6, 11, 0.42) 58%, #07060b 100%),
         linear-gradient(90deg, rgba(7, 6, 11, 0.9) 0%, rgba(7, 6, 11, 0.72) 34%, rgba(7, 6, 11, 0.28) 62%, rgba(7, 6, 11, 0.38) 100%),
@@ -176,7 +176,7 @@ sitemap: true
       color: var(--purple-soft);
     }
     .dek { max-width: none; margin: 0.85rem 0 0; color: var(--ink); font-size: 1.05rem; white-space: nowrap; }
-    .hero .orgs { margin-top: 1.15rem; }
+    .hero .orgs { margin-top: 0.85rem; }
     .roles { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.8rem; }
     .role {
       min-width: 220px; padding: 0.85rem 1rem 0.95rem;
@@ -189,27 +189,43 @@ sitemap: true
     }
     .role strong { display: block; margin-top: 0.2rem; font-weight: 600; }
     .role .zh { margin-top: 0.15rem; font-size: 0.82rem; color: var(--purple-soft); }
-    .below { padding: 1.15rem 0 3.2rem; }
-    .spine { margin: 2.2rem 0 0.8rem; color: var(--muted); }
+    .opening {
+      height: calc(100svh - 68px);
+      display: flex;
+      flex-direction: column;
+    }
+    .below {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      padding: 0.55rem 0 1.15rem;
+    }
+    .spine { margin: 0 0 0.7rem; color: var(--muted); }
     .beats {
       list-style: none; margin: 0; padding: 0;
+      flex: 1;
+      min-height: 0;
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem;
-      align-items: start;
+      align-items: stretch;
     }
+    .beats li { display: flex; min-width: 0; min-height: 0; }
     .beats a {
-      display: flex; flex-direction: column; gap: 0.35rem;
-      padding: 0.9rem 1rem 1rem;
+      display: flex; flex-direction: column;
+      flex: 1; min-height: 0;
       text-decoration: none; background: var(--panel);
       border: 1px solid rgba(109, 74, 255, 0.35);
       overflow: hidden;
     }
     .beats a:has(.beat-art) { gap: 0; padding: 0; }
     .beat-art {
-      display: block; overflow: hidden; line-height: 0;
+      display: block; flex: 1 1 auto; min-height: 0;
+      overflow: hidden; line-height: 0;
       background: #0c0a14;
     }
     .beat-art img {
-      width: 100%; height: auto; display: block;
+      width: 100%; height: 100%; display: block;
+      object-fit: cover; object-position: center;
       transform: scale(1);
       transition: transform 0.7s ease, filter 0.7s ease;
       animation: beat-glow 4.5s ease-in-out infinite;
@@ -223,7 +239,10 @@ sitemap: true
     }
     .beat-copy {
       display: flex; flex-direction: column; gap: 0.35rem;
-      padding: 0.9rem 1rem 1rem;
+      flex: 0 0 9.5rem;
+      height: 9.5rem;
+      box-sizing: border-box;
+      padding: 0.85rem 1rem 0.9rem;
     }
     @keyframes beat-glow {
       0%, 100% { filter: brightness(1); }
@@ -390,6 +409,11 @@ sitemap: true
       .nav-inner { flex-wrap: wrap; min-height: 0; padding: 0.8rem 0; }
       .nav-links { gap: 0.85rem; flex-wrap: wrap; }
       .hero-grid, .facts, .beats, .tiles { grid-template-columns: 1fr; }
+      .opening { height: auto; }
+      .below { display: block; padding: 1.15rem 0 2rem; }
+      .beats li { display: block; }
+      .beat-art { aspect-ratio: 16 / 9; flex: none; height: auto; }
+      .beats a { height: auto; }
       .chapter-mark { display: block; }
       .num { grid-row: auto; }
       .hero {
@@ -442,6 +466,7 @@ sitemap: true
   </header>
 
   <main id="top">
+    <div class="opening">
     <section class="hero">
       <div class="hero-lead">
         <h1>Before embodied AI acts,<br><span class="hero-q">what data should be <em>created</em>, and how should it <em>learn</em>?</span></h1>
@@ -507,15 +532,20 @@ sitemap: true
         </li>
         <li>
           <a href="#agents">
-            <span class="n">03</span>
-            <strong>Multi-agent system</strong>
-            <span>The amplifier. One mistake can spread through the team.</span>
-            <!-- <span class="zh">放大器。一个错误会在系统里被放大。</span> -->
+            <span class="beat-art">
+              <img src="/images/embodied-agents.jpg" alt="Embodied multi-agent intelligence: trajectory modeling, reliable communication, and adaptive coordination.">
+            </span>
+            <span class="beat-copy">
+              <span class="n">03</span>
+              <strong>Multi-agent system</strong>
+              <span>The amplifier. One mistake can spread through the team.</span>
+            </span>
           </a>
         </li>
       </ol>
       </div>
     </section>
+    </div>
 
     <article class="chapter" id="data">
       <div class="wrap chapter-grid">
