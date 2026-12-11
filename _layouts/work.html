@@ -29,9 +29,11 @@ layout: single
   .work-page figure { margin: 1rem 0 1.35rem; text-align: center; }
   .work-page figcaption { color: #666; font-size: 0.95rem; margin-top: 0.45rem; }
   .work-page img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
-  .work-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; align-items: start; margin: 1rem 0 1.35rem; }
-  .work-pair figure { margin: 0; }
-  @media (max-width: 720px) { .work-pair { grid-template-columns: 1fr; } }
+  .work-page .figure-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; align-items: start; }
+  .work-page .figure-row h2 { margin-top: 1.6rem; }
+  @media (max-width: 700px) {
+    .work-page .figure-row { grid-template-columns: 1fr; }
+  }
 </style>
 
 <p class="work-note">以下资料中数据集均为开源数据集；实验数据均为个人离职后的复现结果/随机举例/论文公开数据，不代表公司。</p>
