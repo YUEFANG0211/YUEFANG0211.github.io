@@ -41,10 +41,15 @@ excerpt: "Data algorithms internship: reinforcement learning for driving percept
   <figcaption>目标位置与动作原因</figcaption>
 </figure>
 
-<h2>Drive-MOE</h2>
-<figure>
-  <img src="/images/nio-drivemoe.png" alt="One open-loop trajectory comparing the predicted path with ground truth." />
-  <figcaption>预测轨迹与真值</figcaption>
-</figure>
+<div class="work-pair">
+  <figure>
+    <img src="/images/nio-simlingo.png" alt="Simlingo predicted trajectory compared with ground truth." />
+    <figcaption>Simlingo</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/nio-drivemoe.png" alt="Drive-π0 predicted trajectory compared with ground truth." />
+    <figcaption>Drive-π0</figcaption>
+  </figure>
+</div>
 
 <p><a href="/">返回主页</a></p>
