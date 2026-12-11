@@ -45,7 +45,7 @@ excerpt: "Data algorithms internship: reinforcement learning for driving percept
   <div>
     <h2>Simlingo</h2>
     <figure>
-      <img src="/images/nio-simlingo.png" alt="Simlingo predicted trajectory compared with ground truth." />
+      <img src="/images/nio-simlingo.png?v=20261211" alt="Simlingo predicted trajectory compared with ground truth." />
       <figcaption>预测轨迹与真值</figcaption>
     </figure>
   </div>
