@@ -567,9 +567,9 @@ sitemap: true
                 <strong>数据算法实习生</strong>
                 <span class="tile-brief">Annotation pipeline · Physical VLM · Data infra</span>
                 <ul>
-                  <li><strong>Annotation pipeline.</strong> 结合模型训练和提示词工程进行动作时序分割、语义标注和属性分析，实现百万级别多源异构机器人操作视频的多样化 schema 生产与质量管理。</li>
+                  <li><strong>Annotation pipeline.</strong> 结合模型训练和提示词工程进行原子动作切片、多样化字段标注和属性分析，实现百万级别多源异构机器人操作视频的 schema 生产与质检。</li>
                   <li><strong>Physical VLM.</strong> 为 VLM 提供物理空间与动力学估算、局部意图理解等监督信号，培养模型空间感知与行为决策能力。</li>
-                  <li><strong>Data infra.</strong> 参与数据平台算子研发，面向 RUA、VLA 等场景提供多源异构数据入湖、处理与打包等服务。</li>
+                  <li><strong>Data infra.</strong> 参与数据平台算子研发，面向 RUA、VLA 等模型和不同训练算法提供多源异构数据入湖、处理与打包等服务。</li>
                 </ul>
               </span>
             </button>
@@ -589,7 +589,7 @@ sitemap: true
                 <strong>数据算法实习生</strong>
                 <span class="tile-brief">Data harness · World model</span>
                 <ul>
-                  <li><strong>Data harness.</strong> 探索构建面向驾驶行为训练的闭环数据飞轮，实现训练数据动态筛选与配比调优，部分任务准确率至 80%。</li>
+                  <li><strong>Data harness.</strong> 构建面向驾驶行为训练的闭环数据飞轮，实现训练数据动态筛选与配比调优，部分任务准确率至 80%。</li>
                   <li><strong>World model.</strong> 探索使用 Cosmos Drive Dreams 等世界模型实现自动驾驶仿真数据合成。</li>
                 </ul>
               </span>
@@ -610,8 +610,8 @@ sitemap: true
                 <strong>数据算法实习生</strong>
                 <span class="tile-brief">RL+VLM · VLA · CoT+Diffusion</span>
                 <ul>
-                  <li><strong>RL+VLM.</strong> 对比验证强化学习（GRPO/PPO）相较 SFT 在红绿灯及交通设施检测、路径规划等驾驶任务中的效果优势。</li>
-                  <li><strong>VLA.</strong> 在 Carla 仿真环境中调用 Bench2Drive，对 SimLingo、AutoVLA、Drive-A0 等自驾 VLA 进行实验评估。</li>
+                  <li><strong>RL+VLM.</strong> 对比验证强化学习（GRPO）相较 SFT 在红绿灯及交通设施检测、路径规划等驾驶任务中的效果优势。</li>
+                  <li><strong>VLA.</strong> 在 Carla 仿真环境中调用 Bench2Drive，对 SimLingo、Drive-MOE 等自驾 VLA 进行开闭环实验评估。</li>
                   <li><strong>CoT+Diffusion.</strong> 构造多样化思维链引导模型思考，调用生成式扩散模型对 NuScenes 数据进行长尾场景补充。</li>
                 </ul>
               </span>
@@ -642,13 +642,13 @@ sitemap: true
                 <img src="/images/总框架.png" alt="Diagram of a zero-reference black-box evaluation that scores spatial and attribute hallucination from uncertainty.">
               </span>
               <span class="tile-copy">
-                <span class="tile-kicker">第一作者 · IMAVIS · 中科院二区 · 2024.09–2025.06</span>
+                <span class="tile-kicker">第一作者 · IMAVIS · 中科院二区 · 优秀毕业论文 · 2024.09–2025.06</span>
                 <strong>多模态大语言模型幻觉的检测与量化评估</strong>
                 <span class="tile-brief">Hallucination detection · Excellent thesis</span>
               </span>
             </button>
             <div class="tile-copy">
-              <p>针对 VLM 在复杂场景易产生的感知、时空、逻辑与物理等幻觉，对模型输出进行横纵双向语义处理，提出基于不确定性量化的零参考黑盒评估框架，在开放任务中实现对模型输出幻觉的量化与检测。优秀毕业论文。</p>
+              <p>针对 VLM 在复杂场景易产生的感知、时空、逻辑与物理等幻觉，对模型输出进行横纵双向语义处理，提出基于不确定性量化的零参考黑盒评估框架，在开放任务中实现对模型输出幻觉的量化与检测。</p>
               <p class="tile-links">
                 <a href="https://github.com/YUEFANG0211/Sarah">Code</a>
                 <a href="/publication/sarah">Paper</a>
@@ -696,14 +696,13 @@ sitemap: true
               </span>
               <span class="tile-copy">
                 <span class="tile-kicker">第一作者 · KAIS · CCF-B 在审 · 2025.09 至今</span>
-                <strong>多智能体交互轨迹建模与通信幻觉缓解</strong>
-                <span class="tile-brief">EIM-MAS · Interaction trajectories · Reinforcement learning</span>
+                <strong>多智能体系统偏差信息传播建模与缓解</strong>
+                <span class="tile-brief">EIM-MAS · Bias propagation · Reinforcement learning</span>
               </span>
             </button>
             <div class="tile-copy">
               <ul>
-                <li><strong>Physical-world agents.</strong> 具身智能是物理世界里的 agent，现有的 agent 多是数字世界的 agent。EIM-MAS 把通信幻觉接到具身协同上：错误若在通信里扩散，就会变成物理世界里的动作。</li>
-                <li><strong>Interaction trajectories.</strong> 针对多智能体系统显隐式错误信息级联放大问题，构建多智能体交互轨迹数据，建模多智能体错误交互的时空演化范式。</li>
+                <li><strong>Interaction trajectories.</strong> 针对多智能体系统显隐式错误信息级联放大问题，构建多智能体交互轨迹数据，建模多智能体错误交互时空演化范式。</li>
                 <li><strong>Reinforcement learning.</strong> 结合强化学习与动态掩码机制构建通信网络，引导智能体在通信过程中解耦错误信息，实现差异化协同。</li>
               </ul>
               <p class="tile-links">
@@ -748,6 +747,7 @@ sitemap: true
               <span class="sub">东南大学艺术团舞蹈团 · 2025.09 至今 · 跨年演出、毕业专场</span>
               <span class="sub">北京交通大学合唱团声部长 · 2021.09 – 2024.08 · 一类一等文艺活动优秀奖学金 · 大艺展银奖</span>
               <span class="sub">BAS 跨国支教 · 2023.01 – 2023.02 · 优秀个人 · 国际志愿者证书</span>
+              <span class="sub">院辩论队队员 · 2021.10 – 2025.06</span>
             </li>
             <li>
               <strong>Languages and tools</strong>
@@ -764,7 +764,7 @@ sitemap: true
               <span class="sub">First author · IMAVIS (CAS Q2) · 优秀毕业论文</span>
             </li>
             <li>
-              <strong><a href="/publication/eim-mas">多智能体交互轨迹建模与通信幻觉缓解</a></strong>
+              <strong><a href="/publication/eim-mas">多智能体系统偏差信息传播建模与缓解</a></strong>
               <span class="sub">First author · KAIS (CCF-B), under review · 强化学习与动态掩码</span>
             </li>
             <li>
