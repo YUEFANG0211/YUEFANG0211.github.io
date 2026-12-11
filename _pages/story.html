@@ -282,7 +282,7 @@ sitemap: true
     .mark-line { margin: 0.7rem 0 0; color: var(--ink); }
     .chapter-body { max-width: 66ch; }
     .chapter-body p { margin: 0 0 1rem; }
-    .tiles { display: grid; grid-template-columns: 1fr; gap: 0.9rem; }
+    .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
     .tile {
       display: flex; flex-direction: column; min-width: 0;
       background: var(--panel); border: 1px solid rgba(109, 74, 255, 0.4);
@@ -298,16 +298,10 @@ sitemap: true
       display: block; width: 100%; aspect-ratio: 16 / 10;
       background: #100e18; overflow: hidden;
     }
-    .tile-media.contain {
-      aspect-ratio: auto; height: auto; background: transparent; overflow: visible;
-      display: flex; justify-content: center;
-    }
+    .tile-media.contain { aspect-ratio: auto; height: auto; background: transparent; overflow: visible; }
     .tile-media img { width: 100%; height: 100%; object-fit: cover; }
     .tile-media.photo img { object-position: 62% 42%; }
-    .tile-media.contain img {
-      width: auto; height: auto; object-fit: contain;
-      max-width: min(520px, 100%); max-height: 220px;
-    }
+    .tile-media.contain img { width: 100%; height: auto; object-fit: unset; }
     .tile-copy {
       display: flex; flex-direction: column; gap: 0.28rem;
       padding: 0.9rem 1rem 1rem;
