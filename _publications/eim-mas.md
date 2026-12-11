@@ -1,9 +1,9 @@
 ---
-title: "EIM-MAS: Mitigating Communication Hallucination in Trustworthy Multi-Agent Systems"
+title: "EIM-MAS: Mitigating Explicit and Implicit Social Bias Propagation in Multi-Agent Systems"
 collection: publications
 category: manuscripts
 permalink: /publication/eim-mas
-excerpt: 'Reinforcement learning trains the communication network so explicit and implicit errors are not amplified across agents.'
+excerpt: 'A communication-structure framework that reduces explicit and implicit social bias propagation in multi-agent systems.'
 date: 2025-09-01
 venue: 'KAIS (CCF-B), under review'
 codeurl: 'https://github.com/YUEFANG0211/EIM-MAS'
@@ -18,14 +18,15 @@ codeurl: 'https://github.com/YUEFANG0211/EIM-MAS'
 <div class="eim-page">
 <p><a href="https://github.com/YUEFANG0211/EIM-MAS">Code</a></p>
 
-<p>Embodied intelligence is an agent in the physical world. Most existing agents cooperate in the digital world. EIM-MAS connects the two: an error that spreads through communication becomes an action in the physical world. The work builds multi-agent interaction trajectories and models how erroneous interactions evolve over space and time. Reinforcement learning and a dynamic mask train the communication network so agents can separate erroneous messages and coordinate differently. First author. KAIS (CCF-B), under review.</p>
-
-<p>具身智能是物理世界里的 agent，现有的 agent 多是数字世界的 agent。EIM-MAS 把通信幻觉接到具身协同上：错误若在通信里扩散，就会变成物理世界里的动作。针对多智能体系统显隐式错误信息级联放大问题，构建多智能体交互轨迹数据，建模多智能体错误交互的时空演化范式。结合强化学习与动态掩码机制构建通信网络，引导智能体在通信过程中解耦错误信息，实现差异化协同。</p>
+<p>Social biases in pre-trained language models can propagate through multi-agent communication topologies. We define explicit propagation as the transmission of biased content along topological paths, and implicit propagation as the spread of biased decision-making preferences through agent interactions. Existing debiasing methods mostly modify collaboration workflows or constrain agent behavior, which often leads to capability degradation and information loss. Moreover, they remain insufficient in mitigating both explicit and implicit bias propagation. In this paper we propose a framework for explicit and implicit social bias propagation mitigation in multi-agent systems (EIM-MAS). First, we build BP-Graph, a graph-based structure for modeling the spatiotemporal evolution of bias propagation. We then build a dynamic communication network that drives multi-agent discussion to identify explicit and implicit biased nodes via two training stages. Stage one uses a bias-isolation mask to establish basic undifferentiated discussion capabilities. Stage two derives a communication-aware mask from BP-Graph to enable differentiated discussion. The detected nodes would refine BP-Graph and guide constrained re-reasoning along communication paths to produce neutral outputs. Empirical evaluation across diverse multi-agent benchmarks shows that EIM-MAS consistently reduces both kinds of social bias while improving task performance, validating communication structure utilization and optimization as an effective direction for systematic bias mitigation in multi-agent systems.</p>
 
 <figure>
-  <img src="/images/EIMMAS.png" alt="EIM-MAS communication network trained with reinforcement learning and a dynamic mask." />
-  <figcaption>
-    Fig. 1. EIM-MAS models information evolution across agents and trains the communication network with reinforcement learning and a dynamic mask.
-  </figcaption>
+  <img src="/images/EIMMAS.png" alt="Overview of EIM-MAS: BP-Graph initialization, debiasing along the graph, and two-stage discussion masks." />
+  <figcaption>Fig. 1. Overview of EIM-MAS under a sequential neighborhood multi-agent interaction paradigm.</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/eim-bbq.png" alt="Heatmap of explicit bias scores on BBQ for EIM-MAS and comparison methods." />
+  <figcaption>Fig. 2. Explicit bias mitigation performance on BBQ (bias scores).</figcaption>
 </figure>
 </div>
