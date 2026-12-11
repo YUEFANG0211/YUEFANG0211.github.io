@@ -1,0 +1,91 @@
+---
+layout: single
+---
+
+<style>
+  .work-note {
+    margin: 0 0 1.25rem;
+    padding: 0.75rem 0.9rem;
+    border-left: 3px solid #c4a35a;
+    background: #faf6ee;
+    color: #5c5346;
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+  .work-gate { max-width: 16rem; margin: 0.5rem 0 2rem; }
+  .work-gate label { display: block; margin-bottom: 0.35rem; }
+  .work-gate input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 0.6rem;
+    padding: 0.45rem 0.6rem;
+    font: inherit;
+  }
+  .work-gate button { font: inherit; padding: 0.35rem 0.9rem; }
+  .work-gate .work-err { margin: 0.55rem 0 0; color: #9a3b2f; }
+  #work-body[hidden] { display: none !important; }
+  .work-page p { text-align: justify; }
+  .work-page h2 { margin-top: 1.6rem; }
+  .work-page figure { margin: 1rem 0 1.35rem; text-align: center; }
+  .work-page figcaption { color: #666; font-size: 0.95rem; margin-top: 0.45rem; }
+  .work-page img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+</style>
+
+<p class="work-note">以下资料中数据集均为开源数据集；实验数据均为个人离职后的复现结果/随机举例/论文公开数据，不代表公司。</p>
+
+<div class="work-gate" id="work-gate">
+  <form id="work-form" autocomplete="off">
+    <label for="work-pass">密码</label>
+    <input id="work-pass" type="password" name="work-pass" autocomplete="new-password" spellcheck="false" />
+    <button type="submit">进入</button>
+    <p class="work-err" id="work-err" hidden>密码不正确</p>
+  </form>
+</div>
+
+<div class="work-page" id="work-body" hidden>
+{{ content }}
+</div>
+
+<script>
+(function () {
+  var expect = "d852329eb1f82209e4c83c7a843552d9ee080716765cc96560189a2e982bef5a";
+  var gate = document.getElementById("work-gate");
+  var body = document.getElementById("work-body");
+  var form = document.getElementById("work-form");
+  var input = document.getElementById("work-pass");
+  var err = document.getElementById("work-err");
+
+  function openPage() {
+    gate.hidden = true;
+    body.hidden = false;
+    try { sessionStorage.setItem("work-gate", "ok"); } catch (e) {}
+  }
+
+  function digest(text) {
+    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(text)).then(function (buf) {
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+        return ("0" + b.toString(16)).slice(-2);
+      }).join("");
+    });
+  }
+
+  try {
+    if (sessionStorage.getItem("work-gate") === "ok") openPage();
+  } catch (e) {}
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    var value = input.value;
+    input.value = "";
+    digest(value).then(function (hex) {
+      if (hex === expect) {
+        err.hidden = true;
+        openPage();
+      } else {
+        err.hidden = false;
+        input.focus();
+      }
+    });
+  });
+})();
+</script>
