@@ -9,8 +9,8 @@ excerpt: "Data algorithms internship: a closed-loop driving-behavior data harnes
 
 <h2>数据飞轮</h2>
 <figure>
-  <img src="/images/coowa-engine.png" alt="One round of the data flywheel: retrieve labels, cross-check, train, validate, and keep or drop the recipe." />
-  <figcaption>取数、核对、训练、校验</figcaption>
+  <img src="/images/coowa-harness-1.png" alt="Closed-loop data harness: retrieve driving data, train, and expand the next round from feedback." />
+  <figcaption>取数、训练、反馈、再扩一轮</figcaption>
 </figure>
 
 <h2>红黑节点</h2>
